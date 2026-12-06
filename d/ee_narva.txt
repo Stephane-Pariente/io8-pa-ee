@@ -1,0 +1,14 @@
+@ee_narva|59.2|28.0|ee|Narva
+Central|h|3||Lavretsovi 5|20307||1dx|1hg|o
+Elektra|h|||Paul Kerese 11|||1ck|1fx|o
+Europa|h|3||3. Roheline 8|20605||1eg|1db|o
+Hotel “Vanalinn”|h|||Koidula 6|20307||1dg|1k7|o
+Inger|h|3||Aleksander Puškini 28|20306||1e0|1h9|o
+Kangelaste Hostel|ah|||Kangelaste prospekt 2|20605||1e8|1dn|o
+King|h|3||Lavretsovi 9|20307||1dx|1i4|o
+Narva Hotel|h|||Aleksander Puškini 6|||1bt|1j4|o
+Piiri ääres|ah|||Malmi 4-7|||1co|1io|o
+Rooms|ah|||Vaivara 2|20308||1ax|1ju|o
+Sparta|ah|||Hariduse 18b|20306||1eh|1h5|o
+Тетя Рая|mh||||||1fo|1ck|o
+26 Juuli Stuudio|ap||||||1a6|1dh|mo

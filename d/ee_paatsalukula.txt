@@ -1,0 +1,4 @@
+@ee_paatsalukula|58.3|23.5|ee|Paatsalu küla
+Kapteni maja|mh||||88204||1r1|1d5|o
+Paatsalu puhkekeskus|mh||||88204||1qg|1dl|o
+Ranna Motel|h||||||11b|1ej|o

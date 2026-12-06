@@ -1,0 +1,4 @@
+@ee_ruusmaekula|57.5|26.9|ee|Ruusmäe küla
+Plaani Lodge|mh||||||1c1|1ee|o
+Rogosi mõisa peahoone|h|||Tammiku tee 13|65102||11s|1g6|o
+Suhka turismitalu|mh||||||1eu|1o8|o

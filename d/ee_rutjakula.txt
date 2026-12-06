@@ -1,0 +1,3 @@
+@ee_rutjakula|59.4|26.2|ee|Rutja küla
+Arma Ratsatalu|mh|||2|45451||155|1d3|o
+Toolse Puhkeküla|h|||Võle — Vainupea — Kunda|45443||yw|206|o

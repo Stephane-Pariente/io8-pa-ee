@@ -1,0 +1,160 @@
+@ee_tallinn|59.2|24.5|ee|Tallinn
+Dzingel|h||330|Männiku tee 89|11213||1dk|1op|o
+Hilton Tallinn Park|h|4|202|Friedrich Reinhold Kreutzwaldi 23|10147||1sx|22p|o
+ibis Tallinn Center|h|3|190|Juhkentali 28|10132||1r8|21m|o
+Hampton by Hilton Tallinn|h||184|Tartu mnt 49|10115||1sb|22x|o
+Hyatt Place Tallinn|h|4|169|Sadama 4|10111||1vo|1z0|o
+Tallink Express Hotel|h|3|166|Sadama 9|10111||1vw|1z0|o
+Metropol Spa hotel|h||137|Roseni 9|||1ug|1yu|o
+Mövenpick|h|4|125|Lembitu 12|10114||1s1|1yw|o
+Hotell Ecoland|h||100|Randvere tee 115|11913||28w|2xa|o
+Telegraaf|h|5|83|Vene 9|10123||1u1|1wo|o
+Nunne Boutique Hotel|h||74|Nunne 14|10133||1uc|1va|o
+Gotthard Residents|h|3|48|Pikk 66|10133||1v6|1x8|o
+Olevi Residents|h|3|26|Olevimägi 4|10123||1uj|1wr|o
+Tallinn Apartment Hotel|ap||16|Väike-Ameerika 24|10129||1qk|1s0|o
+MO Hostel|ah||9||||1uj|1xk|o
+Paivilla|h||5|Laine 5|||1jp|1qy|o
+Academic Hostel|ah|||Endla 4|||1s2|1tr|o
+Academic Hostel (HOS)|ah|||Akadeemia tee 11/1|12616||1in|19s|o
+Adoryal Hotell|h||||||1vo|1zh|o
+Alexi Villa|mh|||Sihi 49|11615||1fh|1jz|o
+Aquamarine Hotel|h|3||Pirita tee 20/3|12011||1wo|2c9|o
+Beslev|h||||||1tk|1wm|o
+Braavo|h||||||1uz|1xt|o
+Braavo Spa Hotell|h|||Aia 20|10111||1us|1xn|o
+Capsule Hostels|ah|||Pärnu mnt 106|||1nv|1uh|o
+Centennial Nexus Hotel Tallinn|h|4||Endla 15|||1rp|1ta|o
+Center Hotell|h|||Friedrich Reinhold Kreutzwaldi 2|||1u1|22f|o
+City Center Apartment|mh||||||1vu|1ue|o
+City Center Garden Camping|mh|||Videviku 30|10139||1qf|1sz|o
+City Yard Inn|h|||Narva mnt 9j|10117||1u2|20s|o
+Citybox|h|||Laeva 1|||1uz|1zc|o
+Dancing Eesti Hostel Maris|ah||||||1tk|1wm|o
+Dorell|h|||Karu 39|||1uc|22t|o
+Dunten Hotel|h|||Sõjakooli 3|11316||1kr|1oj|o
+EHE Hostel|ah|||Puuvilla 19|10314||1y5|1il|o
+Economy Hotel|h|||Kopli 2c|||1v2|1ud|o
+Espak Hostel|ah|||Viadukti 42a|||1og|20h|o
+Euphoria|ah|||Roosikrantsi 4|||1se|1vl|o
+Fat Margarets|ah|||Põhja pst 27|||1vu|1x6|o
+Freedom 65|mh|||Vabaduse pst 65|||1dz|1j2|o
+G4Si hostel|ah|||Marsi 10|11316||1ka|1pg|o
+Go Hotel Shnelli|h|||Toompuiestee 37/1|10149||1uj|1tl|o
+Harbour Hostel|ah||||||1v8|20q|o
+Hestia Hotel Barons|h|||Suur-Karja 7|10140||1tj|1wh|o
+Hestia Hotel Europa|h|||Paadi 5|10151||1v2|20e|o
+Hestia Hotel Ilmarine|h|4|||||1vy|1wc|o
+Hestia Hotel Kentmanni|h|||Kentmanni 13|10116||1rv|1yd|o
+Hestia Hotel Seaport|h|||Uus-Sadama 23|10120||1vf|22b|o
+Hostel 31|ah|||Tartu mnt 31|||1so|21i|o
+Hostel Kohver|ah|||Sauna 1|10140||1tk|1wt|o
+Hotel Ibis Styles Tallinn|h|||Toompuiestee 19|10137||1t0|1ss|o
+Hotell Bern|h|||Aia 10|10111||1u7|1y2|o
+Hotell Cru|h|||Viru 8|10140||1ts|1ws|o
+Hotell Meriton|h|||Pikk 29|10133||1ud|1we|o
+Hotell Meriton Old Town Garden|h|||Lai 24|10133||1ug|1w5|o
+Hotell St. Olav|h|||Lai 5|10133||1u9|1vq|o
+Hotell Viru|h|||Viru väljak 4|||1tq|1yt|o
+Humala Hotel|mh|||Humala 4|10617||1rh|1gk|o
+Iglupark|h|||Lennusadama 7|10411||1ye|1sx|o
+Imaginary hostel|ah|||Vene 33-37|||1um|1x2|o
+Kalamaja hostel|ah||||||1w4|1t4|o
+Kalev Spa veekeskus|h|||Aia 18|10111||1um|1xt|o
+Karjatare B&B|ah||||||1wj|1u6|o
+Knight House|ah|||Rüütli 16|10130||1td|1v7|o
+Kreutzwald Hotel|h|||Endla 23|10122||1rl|1so|o
+Lillekula Hotel|h|2||Videviku 18b|||1qe|1tc|o
+Mahtra Hostel|ah|||Mahtra 44|13812||1u8|2wp|o
+Marta 8|h|||Marta 8|||1nj|1tl|o
+Merchant's House|h|||Dunkri 4/6|10123||1tu|1vq|o
+Mercure Tallinn|h|4||Lennujaama tee 2|11101||1p1|29i|o
+Metropol Hotell|h|||Roseni 13|10111||1uk|1yu|o
+My Apartments|ah|||Kotka 2|11315||1px|1qu|o
+My City Hotel|h|||Vana-Posti 11|10146||1td|1wc|o
+Männiku JK|h|||Võidu 16|||1ex|1n3|o
+Nordic Hotel Forum|h|||Viru väljak 3|10111||1u1|1yu|o
+Novotel Living korterhotell|h|||Poordi 5|10156||1vd|1yk|o
+Old Town Backpackers|ah||||||1uf|1xh|o
+Old Town Hostel|ah|||Inseneri 1|||1u7|1xw|o
+Old Town Maestro|h|||Suur-Karja 10|10140||1th|1wd|o
+Old Town Munkenhof|ah|||Munga 4|10123||1u6|1x4|o
+Olematu Rüütel|h|||Kiriku põik 4a|10130||1u3|1uj|o
+Oru Hub Hotel|h|||Narva mnt 120|10127||1vh|2cm|o
+Palace Hotel|h|||Pärnu mnt 14|||1sm|1w5|o
+Park Inn|h|||Narva mnt 9|||1u1|20l|o
+Park Inn by Radisson Meriton Conference & Spa Hotel Tallinn|h|4||Toompuiestee 27|10149||1td|1sk|o
+Pirita|h||||||21s|2i6|o
+Pirita Beach Apartments & Spa|h||||||23m|2k6|o
+Pirita Marina Hotell & Spa|h|||Regati pst 5|||21m|2hx|o
+Pirita kloostri külalistemaja|mh|||Merivälja tee 18|||22c|2ld|o
+Poska Villa|mh||||||1tb|25t|o
+RING Sport Hostel|ah|||Õismäe tee 130|||1oe|14a|o
+Radisson Blu Hotel Olümpia Tallinn|h|||Liivalaia 33|10118||1rz|1zl|o
+Radisson Collection Hotel|h|4||Rävala pst 3|10143||1sv|1zp|o
+Regent Tallinn|h|||Pikk 69|||1v5|1x3|o
+Revelton Suites|h||||||1t1|1rc|o
+Rija Fonnental Design Hotel|h|||Lydia Koidula 13A|10150||1u2|26m|o
+Rija Old Town Hotel|h|||Lai 49|10133||1va|1wr|o
+Rixwell Collection Savoy Boutique Hotel|h|||Suur-Karja 17|10148||1tb|1wl|o
+Rixwell Viru Square Hotel|h||||||1tu|1xa|o
+Rocca Al Mare|h|||Vabaohumuuseumi tee 11|||1rv|162|o
+Rotermanni Hostel 4Floor|ah||||||1u3|1yn|o
+Savoy Boutique|h|||Vabaduse väljak 2|||1t6|1wa|o
+Schlössle|h|||Pühavaimu 13/15|10123||1ub|1ws|o
+St. Barbara|h|||Roosikrantsi 2a|10119||1sg|1vj|o
+St.Barbara Hotell|h|||Roosikrantsi 2a|||1sg|1vk|o
+Stroomi residents|mh||||||1x6|1h2|o
+Susi|h|||Peterburi tee 48|11415||1qx|2h0|o
+Swissôtel|h|5|||||1so|20m|o
+Särgava külalistemaja|mh|||Ernst Särgava allee 4/1|12013||1z6|2sq|o
+Taanilinna|h|||Uus 6|10111||1u2|1xm|o
+Tabinoya|ah|||Nunne 1|||1u2|1vg|o
+Tallink City Hotel|h||||||1to|1zm|o
+Tallink Spa & Conference|h|||Sadama 11a|10111||1vx|1z9|o
+Tallinn Backpackers|ah|||Olevimägi 11|10123||1ur|1x2|o
+Tallinn City Apartments-Old Town Toompea|mh|||Toom-Rüütli 7|10130||1u4|1v2|o
+Tatari 53 Hotell|h|||Tatari 53|10134||1qc|1vr|o
+Teko Hostel|ah|||Lastekodu 13|10113||1s1|22s|o
+The Burman|h|||Rataskaevu 7|10123||1tu|1vh|o
+The Monk´s Bunk|ah|||Lai 22|||1ue|1w6|o
+The Park Mansion|h||||||1v2|1v3|o
+The Three Sisters Hotell|h|||Pikk 71|10133||1v8|1x3|o
+Three Crowns|h|||Vene 8/1|10123||1ty|1wp|o
+Tähetorni Hotell|h|||Tähetorni 16|11625||1g3|12k|o
+Vabriku hostel|ah||||||1vw|1qw|o
+Villa Hortensia|mh|||Vene 6|||1tw|1wv|o
+Villa Kadriorg Hostel|ah|||Köleri 2|10150||1ua|24h|o
+Viru Backpackers|ah|||Viru 5|||1tt|1wv|o
+Viva Hostel|ah|||Telliskivi 24|||1tj|1pd|o
+Viva Nord Hostel|ah|||Ristiku põik 8|10612||1t4|1p1|o
+Volta Hostel|ah||||||1x5|1pc|o
+White Villa|h|||Kännu 26a|13425||1o8|1ni|o
+Yoga Residence|h|||Pärnu mnt 32|||1s1|1w0|o
+Zinc Old Town Hostel|ah|||Väike-Karja 1|||1tk|1wk|o
+boho Guesthouse|mh|||Uus 26|||1uv|1xf|o
+von Stackelberg|h|||Toompuiestee 23|10137||1t8|1sn|o
+Appartement touristique (nom non renseigné)|ap||||||1vx|1wo|mo
+Bob W Ambassador|ap|||Villem Reimani 8|10124||1tk|20k|mo
+Bob W Kesklinn|ap|||Veski 1|10132||1rq|204|mo
+Bob W Telliskivi|ap||||||1ue|1qe|mo
+Campus House by Larsen|ap|||Akadeemia tee 32b|||1jd|19n|mo
+Daily Apartment|ap|||Tatari 56|||1qp|1wp|mo
+Hetke Living Kakumäe|ap||||||1xt|se|mo
+Hôtel (nom non renseigné)|h||||||1t4|1p2|mo
+Jõe apartments|ap||||||1uc|21a|mo
+Larsen Apartments|ap||||||1pe|1hs|mo
+Larsen Apartments|ap||||||1hm|164|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1un|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1u6|1v2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wp|2vy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pärnu mnt 364|||1ff|1cf|mo
+Motel (nom non renseigné)|mo||||||1tx|1wh|mo
+My Apartments|ap|||Sakala 11|||1sd|1wx|mo
+Nowcaz Külaliskortereid|ap||||||1wm|1j8|mo
+Rocca House by Larsen|ap|||Õismäe tee 175|||1p9|15h|mo
+Saue 1 Apartment|ap|||Saue 1|||1to|1qb|mo
+Silva|ap|||Laulu 14|||1bi|1aw|mo
+Sume|ap|||Ehitajate tee 140|13517||1p6|16d|mo
+Tallin City Apartments|ap||||||1tq|1w1|mo
+Tallinn Apartment|ap||||10320||1tv|1mn|mo

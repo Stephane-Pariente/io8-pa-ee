@@ -1,0 +1,17 @@
+@ee_otepaa|57.9|26.3|ee|Otepää
+GMP Clubhotel|h|||Tennisevälja 1|||14l|1ax|o
+Hundu|mo||||||16j|1c0|o
+Karupesa Hotell|h||||||16y|1kh|o
+Kesklinna Hotell|h||||||17u|1hz|o
+Kivitalu Country Hotel|h||||||ss|1gn|o
+Maguse Puhkekeskus|mh||||||13v|1j5|o
+Murakas|h|||Munamäe 28|67403||16k|1jk|o
+Nuustaku Villa|h||||||17a|1g0|o
+Nuustaku puhkemajad|mh||||||123|1lx|o
+ReeDe Villa|mh|||Pühajärve tee 3|67403||17a|1hh|o
+Saaremäe|mh|||Saare 8|67405||14w|1cy|o
+Valge Kroon|mh||||||145|1da|o
+Villa Ottilia|mh||||||17e|1fj|o
+Wooden house with sauna and fireplace near forest, lake and SP|mh||||||15w|1e0|o
+Lombi puhkemaja|ch||||||12s|1iw|mo
+Partsilombi puhkemaja|ch||||||12z|1iz|mo

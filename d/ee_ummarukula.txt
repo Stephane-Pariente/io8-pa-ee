@@ -1,0 +1,11 @@
+@ee_ummarukula|58.8|24.5|ee|Ummaru küla
+Krantsi Kõrts|mh||||||1hu|229|o
+Parvemaja|mo||||||115|17n|o
+Rapla Ratsakeskuse puhkemaja|mh||||||1ej|26u|o
+A.A.Nauri Külaliskorterid|ap|||Tallinna mnt 43|||1jl|29f|mo
+Chalet (nom non renseigné)|ch||||78423||112|17n|mo
+Parvevilla 1|ch||||78423||112|186|mo
+Parvevilla 2|ch||||78423||111|189|mo
+Parvevilla 3|ch||||78423||111|18b|mo
+Parvevilla 4|ch||||78423||110|18d|mo
+Väike parvemaja|ch||||||10u|18q|mo

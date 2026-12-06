@@ -1,0 +1,16 @@
+@ee_vosualevik|59.4|25.6|ee|Võsu alevik
+Rannaliiv|h||11|Aia 5|45501||1cg|2qs|o
+Käsmu puhkemaja|mh||||||1kn|2hf|o
+Külalistemaja Rannamännid|mh||||||1kz|2gi|o
+Laane pansion|mh|||Laane tee 7|45601||1k7|2g3|o
+Lainela puhkeküla|mh||||||1lv|2gh|o
+Palmse külalistemaja|mh||||||v5|2rg|o
+Posti Villa majutus|ah|||Posti 3|||1cu|2sa|o
+Puhkekeskus Vihasoo|mh||||||18r|1s1|o
+Sinisalu puhkemaja|mh||||||1l6|2g9|o
+Sireli puhketalu|mh||||||1k3|2gj|o
+Uustalu kodumajutus|mh||||||1mj|2gb|o
+Vahtra Turismitalu Käsmus|mh||||||1ka|2fp|o
+Viinavabriku külalistemaja|mh||||||vq|2qt|o
+Viinistu Art Hotel|h||||||1wj|16f|o
+Merekalda külalistemaja-apartement|ap||||||1if|2f7|mo

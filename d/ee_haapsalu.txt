@@ -1,0 +1,22 @@
+@ee_haapsalu|58.8|23.3|ee|Haapsalu
+Endla hostel|ah||9|Endla 5|90504||142|1th|o
+Tiny Marienholm|h||7|Uus-Sadama 25|90502||176|1oo|o
+Baltic Hotel Promenaadi|h||||||16q|1sd|o
+Fra Mare Thalasso Spa|h|||Ranna tee 2|90403||12z|1oa|o
+Hermannuse maja|h|||Karja 1a|90502||155|1u1|o
+Hestia Haapsalu Spa|h|||Sadama 9|90502||168|1sc|o
+Hotell Kongo|h|||Kalda 19|90503||148|1t0|o
+Kassikäpa Villa|h||||||xa|1m5|o
+Luigelahe kodumajutus|mh||||||15c|1vh|o
+Old Hapsal Hotel|h|||Lahe 11|90503||14v|1s2|o
+Päeva villa|h||||||14p|1rk|o
+Reinholdi Majutus|mh|||Friedrich Reinhold Kreutzwaldi 8/1|90504||13n|1tm|o
+Rondo Guesthouse|mh||||||147|1ub|o
+Villa Friedheim|h|||Supeluse 2|||163|1te|o
+Villa Marienholm|h|||Väike-Viigi 10|90502||16o|1qe|o
+Appartement touristique (nom non renseigné)|ap||||||175|1rj|mo
+Ethe Villa Family Home|ap|||Ehte 7|90502||15a|1tc|mo
+KaksTeist|ap|||Karja 12|||14y|1tk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13c|1wz|mo
+Pullapää puhkekeskus|ch||||||139|177|mo
+Villa Frieda|ch||||||15c|1tj|mo

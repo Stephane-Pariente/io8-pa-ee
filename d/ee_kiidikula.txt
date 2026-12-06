@@ -1,0 +1,4 @@
+@ee_kiidikula|57.6|26.7|ee|Kiidi küla
+Ala-Kiidi|mh||||66234||14n|1j4|o
+Lätte turismitalu|mh||||||19m|1d3|o
+Rohtlätte turismitalu|mh||||||1dh|1ga|o

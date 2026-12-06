@@ -1,0 +1,12 @@
+@ee_narvajoesuu|59.3|27.9|ee|Narva-Jõesuu
+Merepargi ApartHotel & Cafe|ap||38|Lydia Koidula 13a|29023||148|wd|o
+Algus|mh||||||18j|13t|o
+Laine|mh|||Aia 9|29023||190|11h|o
+Liivarand|h|||Lydia Koidula 21|29023||130|uf|o
+Mereranna|ah|||Aia 17|29023||185|10j|o
+Meresuu Spa & Hotel|h|||Aia 48a|29023||168|z7|o
+Narva-Jõesuu Spa Hotel|h|||Aia 3|29023||196|11x|o
+Noorus spa hotel|h|||Lydia Koidula 19|29023||146|w2|o
+Pohjarannik|h|||Vabaduse 75|29023||151|xp|o
+Veagles|h|||Mäe 26a/2|29022||17o|15v|o
+YES Hotel|h||||||18h|12m|o

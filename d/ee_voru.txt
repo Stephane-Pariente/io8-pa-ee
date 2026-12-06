@@ -1,0 +1,12 @@
+@ee_voru|57.7|26.8|ee|Võru
+Georgi hotell|h||18|Jüri 38a|65610||13z|1k6|o
+Kagu Hostel|ah||10||||13x|1ny|o
+Ränduri külalistemaja|mh||10||||141|1k2|o
+Uma Kuup|mh||10|Lydia Koidula 6|65608||15l|1id|o
+Mõisa Ait|mh||5||||14p|1ir|o
+Villa Margit|mh||3||||16b|1hx|o
+Karikakra B&B|mh||||||tj|1u0|o
+Kubija Hotel and Naturespa|h|||Männiku 43a|65603||vw|1lp|o
+Kuningatalu|mh||||||148|1cq|o
+Tamula hotell|h|||Vee 4|65609||13s|1hj|o
+Võru kodu|ap|||Petseri 35|65610||12z|1jh|mo

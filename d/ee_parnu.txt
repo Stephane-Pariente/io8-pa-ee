@@ -1,0 +1,60 @@
+@ee_parnu|58.2|24.1|ee|Pärnu
+Part Spaa Hotell|h||210|Ranna pst 9|80012||1bx|34y|o
+Rannahotell|h|4|55|Ranna pst 5|80012||1c7|33x|o
+Konse motell|mo||32|Suur-Jõe 44a|80021||1fg|3ag|o
+Kapten Mihkel Kurgo Villa|h||27||||1cp|348|o
+Pärnu rannastaadion|ah||25|Ranna pst 2|||1ce|341|o
+Emmi|h|3|17|Laine 2|80016||1ck|3cn|o
+Seedri Residence|h|4|6|Seedri 4|80010||1ek|304|o
+Aleksandri|mh|||Vana-Rääma 8|||1hk|32h|o
+Alex Hotell|h||||||1f3|32u|o
+Ammende villa|h|||Mere pst 7|80012||1e5|30v|o
+Anette|ah|||Tallinna mnt 59/2|80034||1j4|31g|o
+Bristol|h||||||1fb|348|o
+Carolina Hotell|h||||||1f4|2zw|o
+Centrum|ah||||||1fb|346|o
+Delfine|h||||||1dl|337|o
+Elupuu Apartments|mh||||||1ho|31l|o
+Estonia Hotell ja restoran|h|||A. H. Tammsaare pst 4a|80010||1df|33b|o
+Estonia Ravispaa ja Hotell|h|||Sääse 7|80012||1do|32e|o
+Estonia Spaa- ja konverentsimaja|h|||A. H. Tammsaare pst 6|80015||1db|33q|o
+Frost Hotel|h||||||1f2|32p|o
+Hedon SPA & Hotel|h|4||Ranna pst 1|||1cq|31v|o
+Hommiku hostel|ah||||||1fa|340|o
+Hotell Hansalinn|h||||||1fj|32k|o
+Hotell Legend|h|||Lehe 3|80012||1cw|33h|o
+Hotell Vesiroos|h|||Esplanaadi 42a|80012||1eo|30n|o
+Inge Villa|mh|||Kaarli 20|||1ci|34x|o
+Kanali Villa|mh|||Kanali 8f|80018||1d4|39l|o
+Koidula Park Hotell|h||||||1f5|345|o
+Lõuna Hostel|ah||||||1ew|324|o
+Muuli Majutus|mh||||||1f0|2zv|o
+Pärnu Hotell|h|||Rüütli 44|80010||1fg|350|o
+Pärnu Jahisadama külalistemaja|mh||||||1fq|305|o
+Ranna Villa|mh||||||1f3|2zx|o
+Rähni külalistemaja|mh|||Riia mnt 57|80019||1ek|38r|o
+Saare Automaat Hostel|ah||||||18x|3jf|o
+Sadama Villa|mh|||Sadama 13|80012||1fd|30e|o
+Sanatoorium Tervis|h|||Seedri 6/2|80012||1es|2zm|o
+St Peterburg Hotell|h||||||1fk|33s|o
+Strand|h|4||A. H. Tammsaare pst 35|80016||1c4|38x|o
+Tammsaare Hotell|h|||A. H. Tammsaare pst 24b|80015||1cr|35x|o
+Terve Hostel|ah||||||1f1|2zx|o
+Tervise Paradiis|h||||||1c4|36a|o
+Victoria|h|||Kuninga 25|80014||1f3|33r|o
+Viiking Spa Hotell|h|3||Sadama 15|80012||1f7|306|o
+Villa Goldmann|mh|||Ringi 44/1|80012||1ev|30j|o
+Villa Johanna|mh||||||1di|31d|o
+Villa Kristina|h||||||1dl|31b|o
+Villa Mare|mh||||||1dk|331|o
+Villa Marleen|mh|||Seedri 17|80012||1ev|2zr|o
+Villa Meri|mh|||Võimlemise 6|80014||1eq|34f|o
+Villa Meri Holiday Cottage|mh|||Võimlemise 6/1|80014||1eo|34a|o
+Villa Wesset|h||||||1di|32x|o
+Võõrad Öös|ah|||Uus Tm 3|||1fg|338|o
+Wasa Hotell ja Taastusravi|h|||Eha 2|80012||1dc|31q|o
+Wasa resort|h|||Suvituse 14|80012||1dd|320|o
+Auberge de jeunesse (nom non renseigné)|ah||||||10c|1gk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h0|3c1|mo
+Cabin Guesthouse with free parking|ap|||Esplanaadi 8|||1eb|33i|mo
+Suur-Posti 3|ap|||Suur-Posti 3|80019||1ez|375|mo

@@ -1,0 +1,6 @@
+@ee_rougealevik|57.6|26.8|ee|Rõuge alevik
+Ala-Rõuge|mh||||||106|w6|o
+Ala-Rõuge külalistemaja|mh||||||103|vt|o
+Kanarbiku turismitalu|mh||||||12q|ve|o
+Mäe turismitalu|mh||||||129|u9|o
+Rõuge Suurjärve Külalistemaja|mh|||Metsa 5/1|66201||10l|y4|o

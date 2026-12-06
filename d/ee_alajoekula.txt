@@ -1,0 +1,4 @@
+@ee_alajoekula|58.9|27.3|ee|Alajõe küla
+Katarina|ah||||41001||un|148|o
+Mäe|ah||||41001||tz|152|o
+Okka Puhkemaja|ah||||41001||uc|12x|o

@@ -1,0 +1,57 @@
+@ee_viljandi|58.2|25.2|ee|Viljandi
+Hotell Centrum|h|3|24|Tallinna 24|71008||1aq|32p|o
+H7 Stuudiokodud|mh||12|Hariduse 7|71011||18p|30q|o
+Aasa külalistemaja|h|||Aasa 6|71004||18z|35i|o
+Academus Hostel|ah|||Väike 6|71004||19p|34x|o
+Alice külalistemaja|mh|||Carl Robert Jakobsoni 55|71004||1a3|36g|o
+Eino Meiesaare kodumajutus|mh|||Kullamäe 21|71008||1cv|34w|o
+Endla Hotell|h|2||Endla 9|71008||1bj|33g|o
+Felixi Maja|mh|||Pirni 14|71017||1c0|380|o
+Grand Hotel Viljandi|h|4|||||19u|337|o
+Happy Home Apartment|mh||||||15q|2yp|o
+Hilda Villa|mh|||Valuoja pst 7|71014||1ab|2z8|o
+Hostel Ingeri|h|||Pikk 2c|71003||197|326|o
+Hostel Just Rest|ah|||Ranna pst 6|71003||191|34s|o
+Huntaugu kodumajutus|mh|||Anton Irve 1-3|71010||17d|2zp|o
+Jakobsoni|mh|||Carl Robert Jakobsoni 30a|||1a1|35c|o
+Kaare puhkemaja|mh|||Suur-Kaare 112|||1ci|2zj|o
+Kauba Apartment|mh||||||19d|32p|o
+Kevade Apartment|ah||||||1a3|2wl|o
+Kirsimäe Maja|mh|||Lossi|||194|32q|o
+Koidu Apartment|mh||||||19s|33x|o
+Kõpu Kõrtsitalu|ah||||||z7|ti|o
+Leola külaliskorter|mh|||Leola 10|||1a1|30o|o
+Lossikambri külaliskorter|mh||||||196|32s|o
+Männimäe Külalistemaja|h|||Riia mnt 52d|71009||14p|2wh|o
+Park Hotell Viljandi|h|4||Johan Laidoneri plats 8|71020||19c|337|o
+Peetrimõisa Villa|h|||Pirni 4|71017||1c3|37j|o
+Pinska külalistemaja|mh||||||15u|2ha|o
+Rehe kodumajutus|mh|||Rehe 18|||1cl|2y3|o
+Saare kodumajutus|mh|||Carl Robert Jakobsoni 57A|||1a2|36x|o
+Sammuli Puhkekeskus|mh||||70109||12g|2zx|o
+Sanderi puhkemaja|mh||||||1dl|35e|o
+Schoss Fellin|h|||Tasuja pst 4|71020||194|31d|o
+Studio apartment|ah|||Tartu|71004||198|35i|o
+Summer apartment|mh|||Hariduse 3|71003||18w|30w|o
+Temple of Harmony in the centre of Viljandi|mh||||||1a1|33d|o
+The Guest Apartment|mh||||||195|33x|o
+VIKK hostel|ah||||||1h3|3iw|o
+Vanalinna apartement|mh||||||1a5|33b|o
+Voodikoht Viljandis|ah||||||19k|38b|o
+Oru Villa|ap||4|Oru 21a|71003||18z|33s|mo
+Fellin Apartment|ap||3|Pikk 11-6|||194|32c|mo
+Ada Johanna Castle Hills Apartment|ap||2|Hariduse 12|71011||18g|30k|mo
+Arkaadia aed|ap||2|Väike-Turu 6b|||19n|32n|mo
+Castle Hills Residence|ap||2|Pikk 20|71003||18t|32x|mo
+Harmonica Apartment|ap||2|Posti 14|||1a3|333|mo
+Lake stay|ap||2|Tartu 31|71004||19g|34y|mo
+Lille Lux Apartment|ap||2|Posti 14|||1a4|332|mo
+Lutsu Apartment|ap||2|Lutsu 8|71003||18x|330|mo
+Mulgi Apartment|ap||2|Posti 14|71007||1a3|335|mo
+Punane Loss|ap||2|Pikk 5|71003||19a|32a|mo
+Posti Old Town Apartment|ap||1|Posti 14|71004||1a4|335|mo
+Appartement touristique (nom non renseigné)|ap|||Munga 4|71003||19b|32h|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1j4|5zj|mo
+Chalet (nom non renseigné)|ch||||||1j8|5zt|mo
+Järvevaatega studio|ap|||Pikk 20a|71003||18r|32u|mo
+Vana Kasiino Apartement|ap||||||1a5|339|mo

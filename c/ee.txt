@@ -1,0 +1,1080 @@
+@ee_tallinn|59.2|24.5|ee|Tallinn
+Dzingel|h||330|Männiku tee 89|11213||1dk|1op|o
+Hilton Tallinn Park|h|4|202|Friedrich Reinhold Kreutzwaldi 23|10147||1sx|22p|o
+ibis Tallinn Center|h|3|190|Juhkentali 28|10132||1r8|21m|o
+Hampton by Hilton Tallinn|h||184|Tartu mnt 49|10115||1sb|22x|o
+Hyatt Place Tallinn|h|4|169|Sadama 4|10111||1vo|1z0|o
+Tallink Express Hotel|h|3|166|Sadama 9|10111||1vw|1z0|o
+Metropol Spa hotel|h||137|Roseni 9|||1ug|1yu|o
+Mövenpick|h|4|125|Lembitu 12|10114||1s1|1yw|o
+Hotell Ecoland|h||100|Randvere tee 115|11913||28w|2xa|o
+Telegraaf|h|5|83|Vene 9|10123||1u1|1wo|o
+Nunne Boutique Hotel|h||74|Nunne 14|10133||1uc|1va|o
+Gotthard Residents|h|3|48|Pikk 66|10133||1v6|1x8|o
+Olevi Residents|h|3|26|Olevimägi 4|10123||1uj|1wr|o
+Tallinn Apartment Hotel|ap||16|Väike-Ameerika 24|10129||1qk|1s0|o
+MO Hostel|ah||9||||1uj|1xk|o
+Paivilla|h||5|Laine 5|||1jp|1qy|o
+Academic Hostel|ah|||Endla 4|||1s2|1tr|o
+Academic Hostel (HOS)|ah|||Akadeemia tee 11/1|12616||1in|19s|o
+Adoryal Hotell|h||||||1vo|1zh|o
+Alexi Villa|mh|||Sihi 49|11615||1fh|1jz|o
+Aquamarine Hotel|h|3||Pirita tee 20/3|12011||1wo|2c9|o
+Beslev|h||||||1tk|1wm|o
+Braavo|h||||||1uz|1xt|o
+Braavo Spa Hotell|h|||Aia 20|10111||1us|1xn|o
+Capsule Hostels|ah|||Pärnu mnt 106|||1nv|1uh|o
+Centennial Nexus Hotel Tallinn|h|4||Endla 15|||1rp|1ta|o
+Center Hotell|h|||Friedrich Reinhold Kreutzwaldi 2|||1u1|22f|o
+City Center Apartment|mh||||||1vu|1ue|o
+City Center Garden Camping|mh|||Videviku 30|10139||1qf|1sz|o
+City Yard Inn|h|||Narva mnt 9j|10117||1u2|20s|o
+Citybox|h|||Laeva 1|||1uz|1zc|o
+Dancing Eesti Hostel Maris|ah||||||1tk|1wm|o
+Dorell|h|||Karu 39|||1uc|22t|o
+Dunten Hotel|h|||Sõjakooli 3|11316||1kr|1oj|o
+EHE Hostel|ah|||Puuvilla 19|10314||1y5|1il|o
+Economy Hotel|h|||Kopli 2c|||1v2|1ud|o
+Espak Hostel|ah|||Viadukti 42a|||1og|20h|o
+Euphoria|ah|||Roosikrantsi 4|||1se|1vl|o
+Fat Margarets|ah|||Põhja pst 27|||1vu|1x6|o
+Freedom 65|mh|||Vabaduse pst 65|||1dz|1j2|o
+G4Si hostel|ah|||Marsi 10|11316||1ka|1pg|o
+Go Hotel Shnelli|h|||Toompuiestee 37/1|10149||1uj|1tl|o
+Harbour Hostel|ah||||||1v8|20q|o
+Hestia Hotel Barons|h|||Suur-Karja 7|10140||1tj|1wh|o
+Hestia Hotel Europa|h|||Paadi 5|10151||1v2|20e|o
+Hestia Hotel Ilmarine|h|4|||||1vy|1wc|o
+Hestia Hotel Kentmanni|h|||Kentmanni 13|10116||1rv|1yd|o
+Hestia Hotel Seaport|h|||Uus-Sadama 23|10120||1vf|22b|o
+Hostel 31|ah|||Tartu mnt 31|||1so|21i|o
+Hostel Kohver|ah|||Sauna 1|10140||1tk|1wt|o
+Hotel Ibis Styles Tallinn|h|||Toompuiestee 19|10137||1t0|1ss|o
+Hotell Bern|h|||Aia 10|10111||1u7|1y2|o
+Hotell Cru|h|||Viru 8|10140||1ts|1ws|o
+Hotell Meriton|h|||Pikk 29|10133||1ud|1we|o
+Hotell Meriton Old Town Garden|h|||Lai 24|10133||1ug|1w5|o
+Hotell St. Olav|h|||Lai 5|10133||1u9|1vq|o
+Hotell Viru|h|||Viru väljak 4|||1tq|1yt|o
+Humala Hotel|mh|||Humala 4|10617||1rh|1gk|o
+Iglupark|h|||Lennusadama 7|10411||1ye|1sx|o
+Imaginary hostel|ah|||Vene 33-37|||1um|1x2|o
+Kalamaja hostel|ah||||||1w4|1t4|o
+Kalev Spa veekeskus|h|||Aia 18|10111||1um|1xt|o
+Karjatare B&B|ah||||||1wj|1u6|o
+Knight House|ah|||Rüütli 16|10130||1td|1v7|o
+Kreutzwald Hotel|h|||Endla 23|10122||1rl|1so|o
+Lillekula Hotel|h|2||Videviku 18b|||1qe|1tc|o
+Mahtra Hostel|ah|||Mahtra 44|13812||1u8|2wp|o
+Marta 8|h|||Marta 8|||1nj|1tl|o
+Merchant's House|h|||Dunkri 4/6|10123||1tu|1vq|o
+Mercure Tallinn|h|4||Lennujaama tee 2|11101||1p1|29i|o
+Metropol Hotell|h|||Roseni 13|10111||1uk|1yu|o
+My Apartments|ah|||Kotka 2|11315||1px|1qu|o
+My City Hotel|h|||Vana-Posti 11|10146||1td|1wc|o
+Männiku JK|h|||Võidu 16|||1ex|1n3|o
+Nordic Hotel Forum|h|||Viru väljak 3|10111||1u1|1yu|o
+Novotel Living korterhotell|h|||Poordi 5|10156||1vd|1yk|o
+Old Town Backpackers|ah||||||1uf|1xh|o
+Old Town Hostel|ah|||Inseneri 1|||1u7|1xw|o
+Old Town Maestro|h|||Suur-Karja 10|10140||1th|1wd|o
+Old Town Munkenhof|ah|||Munga 4|10123||1u6|1x4|o
+Olematu Rüütel|h|||Kiriku põik 4a|10130||1u3|1uj|o
+Oru Hub Hotel|h|||Narva mnt 120|10127||1vh|2cm|o
+Palace Hotel|h|||Pärnu mnt 14|||1sm|1w5|o
+Park Inn|h|||Narva mnt 9|||1u1|20l|o
+Park Inn by Radisson Meriton Conference & Spa Hotel Tallinn|h|4||Toompuiestee 27|10149||1td|1sk|o
+Pirita|h||||||21s|2i6|o
+Pirita Beach Apartments & Spa|h||||||23m|2k6|o
+Pirita Marina Hotell & Spa|h|||Regati pst 5|||21m|2hx|o
+Pirita kloostri külalistemaja|mh|||Merivälja tee 18|||22c|2ld|o
+Poska Villa|mh||||||1tb|25t|o
+RING Sport Hostel|ah|||Õismäe tee 130|||1oe|14a|o
+Radisson Blu Hotel Olümpia Tallinn|h|||Liivalaia 33|10118||1rz|1zl|o
+Radisson Collection Hotel|h|4||Rävala pst 3|10143||1sv|1zp|o
+Regent Tallinn|h|||Pikk 69|||1v5|1x3|o
+Revelton Suites|h||||||1t1|1rc|o
+Rija Fonnental Design Hotel|h|||Lydia Koidula 13A|10150||1u2|26m|o
+Rija Old Town Hotel|h|||Lai 49|10133||1va|1wr|o
+Rixwell Collection Savoy Boutique Hotel|h|||Suur-Karja 17|10148||1tb|1wl|o
+Rixwell Viru Square Hotel|h||||||1tu|1xa|o
+Rocca Al Mare|h|||Vabaohumuuseumi tee 11|||1rv|162|o
+Rotermanni Hostel 4Floor|ah||||||1u3|1yn|o
+Savoy Boutique|h|||Vabaduse väljak 2|||1t6|1wa|o
+Schlössle|h|||Pühavaimu 13/15|10123||1ub|1ws|o
+St. Barbara|h|||Roosikrantsi 2a|10119||1sg|1vj|o
+St.Barbara Hotell|h|||Roosikrantsi 2a|||1sg|1vk|o
+Stroomi residents|mh||||||1x6|1h2|o
+Susi|h|||Peterburi tee 48|11415||1qx|2h0|o
+Swissôtel|h|5|||||1so|20m|o
+Särgava külalistemaja|mh|||Ernst Särgava allee 4/1|12013||1z6|2sq|o
+Taanilinna|h|||Uus 6|10111||1u2|1xm|o
+Tabinoya|ah|||Nunne 1|||1u2|1vg|o
+Tallink City Hotel|h||||||1to|1zm|o
+Tallink Spa & Conference|h|||Sadama 11a|10111||1vx|1z9|o
+Tallinn Backpackers|ah|||Olevimägi 11|10123||1ur|1x2|o
+Tallinn City Apartments-Old Town Toompea|mh|||Toom-Rüütli 7|10130||1u4|1v2|o
+Tatari 53 Hotell|h|||Tatari 53|10134||1qc|1vr|o
+Teko Hostel|ah|||Lastekodu 13|10113||1s1|22s|o
+The Burman|h|||Rataskaevu 7|10123||1tu|1vh|o
+The Monk´s Bunk|ah|||Lai 22|||1ue|1w6|o
+The Park Mansion|h||||||1v2|1v3|o
+The Three Sisters Hotell|h|||Pikk 71|10133||1v8|1x3|o
+Three Crowns|h|||Vene 8/1|10123||1ty|1wp|o
+Tähetorni Hotell|h|||Tähetorni 16|11625||1g3|12k|o
+Vabriku hostel|ah||||||1vw|1qw|o
+Villa Hortensia|mh|||Vene 6|||1tw|1wv|o
+Villa Kadriorg Hostel|ah|||Köleri 2|10150||1ua|24h|o
+Viru Backpackers|ah|||Viru 5|||1tt|1wv|o
+Viva Hostel|ah|||Telliskivi 24|||1tj|1pd|o
+Viva Nord Hostel|ah|||Ristiku põik 8|10612||1t4|1p1|o
+Volta Hostel|ah||||||1x5|1pc|o
+White Villa|h|||Kännu 26a|13425||1o8|1ni|o
+Yoga Residence|h|||Pärnu mnt 32|||1s1|1w0|o
+Zinc Old Town Hostel|ah|||Väike-Karja 1|||1tk|1wk|o
+boho Guesthouse|mh|||Uus 26|||1uv|1xf|o
+von Stackelberg|h|||Toompuiestee 23|10137||1t8|1sn|o
+Appartement touristique (nom non renseigné)|ap||||||1vx|1wo|mo
+Bob W Ambassador|ap|||Villem Reimani 8|10124||1tk|20k|mo
+Bob W Kesklinn|ap|||Veski 1|10132||1rq|204|mo
+Bob W Telliskivi|ap||||||1ue|1qe|mo
+Campus House by Larsen|ap|||Akadeemia tee 32b|||1jd|19n|mo
+Daily Apartment|ap|||Tatari 56|||1qp|1wp|mo
+Hetke Living Kakumäe|ap||||||1xt|se|mo
+Hôtel (nom non renseigné)|h||||||1t4|1p2|mo
+Jõe apartments|ap||||||1uc|21a|mo
+Larsen Apartments|ap||||||1pe|1hs|mo
+Larsen Apartments|ap||||||1hm|164|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1un|1j8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1u6|1v2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wp|2vy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pärnu mnt 364|||1ff|1cf|mo
+Motel (nom non renseigné)|mo||||||1tx|1wh|mo
+My Apartments|ap|||Sakala 11|||1sd|1wx|mo
+Nowcaz Külaliskortereid|ap||||||1wm|1j8|mo
+Rocca House by Larsen|ap|||Õismäe tee 175|||1p9|15h|mo
+Saue 1 Apartment|ap|||Saue 1|||1to|1qb|mo
+Silva|ap|||Laulu 14|||1bi|1aw|mo
+Sume|ap|||Ehitajate tee 140|13517||1p6|16d|mo
+Tallin City Apartments|ap||||||1tq|1w1|mo
+Tallinn Apartment|ap||||10320||1tv|1mn|mo
+@ee_parnu|58.2|24.1|ee|Pärnu
+Part Spaa Hotell|h||210|Ranna pst 9|80012||1bx|34y|o
+Rannahotell|h|4|55|Ranna pst 5|80012||1c7|33x|o
+Konse motell|mo||32|Suur-Jõe 44a|80021||1fg|3ag|o
+Kapten Mihkel Kurgo Villa|h||27||||1cp|348|o
+Pärnu rannastaadion|ah||25|Ranna pst 2|||1ce|341|o
+Emmi|h|3|17|Laine 2|80016||1ck|3cn|o
+Seedri Residence|h|4|6|Seedri 4|80010||1ek|304|o
+Aleksandri|mh|||Vana-Rääma 8|||1hk|32h|o
+Alex Hotell|h||||||1f3|32u|o
+Ammende villa|h|||Mere pst 7|80012||1e5|30v|o
+Anette|ah|||Tallinna mnt 59/2|80034||1j4|31g|o
+Bristol|h||||||1fb|348|o
+Carolina Hotell|h||||||1f4|2zw|o
+Centrum|ah||||||1fb|346|o
+Delfine|h||||||1dl|337|o
+Elupuu Apartments|mh||||||1ho|31l|o
+Estonia Hotell ja restoran|h|||A. H. Tammsaare pst 4a|80010||1df|33b|o
+Estonia Ravispaa ja Hotell|h|||Sääse 7|80012||1do|32e|o
+Estonia Spaa- ja konverentsimaja|h|||A. H. Tammsaare pst 6|80015||1db|33q|o
+Frost Hotel|h||||||1f2|32p|o
+Hedon SPA & Hotel|h|4||Ranna pst 1|||1cq|31v|o
+Hommiku hostel|ah||||||1fa|340|o
+Hotell Hansalinn|h||||||1fj|32k|o
+Hotell Legend|h|||Lehe 3|80012||1cw|33h|o
+Hotell Vesiroos|h|||Esplanaadi 42a|80012||1eo|30n|o
+Inge Villa|mh|||Kaarli 20|||1ci|34x|o
+Kanali Villa|mh|||Kanali 8f|80018||1d4|39l|o
+Koidula Park Hotell|h||||||1f5|345|o
+Lõuna Hostel|ah||||||1ew|324|o
+Muuli Majutus|mh||||||1f0|2zv|o
+Pärnu Hotell|h|||Rüütli 44|80010||1fg|350|o
+Pärnu Jahisadama külalistemaja|mh||||||1fq|305|o
+Ranna Villa|mh||||||1f3|2zx|o
+Rähni külalistemaja|mh|||Riia mnt 57|80019||1ek|38r|o
+Saare Automaat Hostel|ah||||||18x|3jf|o
+Sadama Villa|mh|||Sadama 13|80012||1fd|30e|o
+Sanatoorium Tervis|h|||Seedri 6/2|80012||1es|2zm|o
+St Peterburg Hotell|h||||||1fk|33s|o
+Strand|h|4||A. H. Tammsaare pst 35|80016||1c4|38x|o
+Tammsaare Hotell|h|||A. H. Tammsaare pst 24b|80015||1cr|35x|o
+Terve Hostel|ah||||||1f1|2zx|o
+Tervise Paradiis|h||||||1c4|36a|o
+Victoria|h|||Kuninga 25|80014||1f3|33r|o
+Viiking Spa Hotell|h|3||Sadama 15|80012||1f7|306|o
+Villa Goldmann|mh|||Ringi 44/1|80012||1ev|30j|o
+Villa Johanna|mh||||||1di|31d|o
+Villa Kristina|h||||||1dl|31b|o
+Villa Mare|mh||||||1dk|331|o
+Villa Marleen|mh|||Seedri 17|80012||1ev|2zr|o
+Villa Meri|mh|||Võimlemise 6|80014||1eq|34f|o
+Villa Meri Holiday Cottage|mh|||Võimlemise 6/1|80014||1eo|34a|o
+Villa Wesset|h||||||1di|32x|o
+Võõrad Öös|ah|||Uus Tm 3|||1fg|338|o
+Wasa Hotell ja Taastusravi|h|||Eha 2|80012||1dc|31q|o
+Wasa resort|h|||Suvituse 14|80012||1dd|320|o
+Auberge de jeunesse (nom non renseigné)|ah||||||10c|1gk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h0|3c1|mo
+Cabin Guesthouse with free parking|ap|||Esplanaadi 8|||1eb|33i|mo
+Suur-Posti 3|ap|||Suur-Posti 3|80019||1ez|375|mo
+@ee_viljandi|58.2|25.2|ee|Viljandi
+Hotell Centrum|h|3|24|Tallinna 24|71008||1aq|32p|o
+H7 Stuudiokodud|mh||12|Hariduse 7|71011||18p|30q|o
+Aasa külalistemaja|h|||Aasa 6|71004||18z|35i|o
+Academus Hostel|ah|||Väike 6|71004||19p|34x|o
+Alice külalistemaja|mh|||Carl Robert Jakobsoni 55|71004||1a3|36g|o
+Eino Meiesaare kodumajutus|mh|||Kullamäe 21|71008||1cv|34w|o
+Endla Hotell|h|2||Endla 9|71008||1bj|33g|o
+Felixi Maja|mh|||Pirni 14|71017||1c0|380|o
+Grand Hotel Viljandi|h|4|||||19u|337|o
+Happy Home Apartment|mh||||||15q|2yp|o
+Hilda Villa|mh|||Valuoja pst 7|71014||1ab|2z8|o
+Hostel Ingeri|h|||Pikk 2c|71003||197|326|o
+Hostel Just Rest|ah|||Ranna pst 6|71003||191|34s|o
+Huntaugu kodumajutus|mh|||Anton Irve 1-3|71010||17d|2zp|o
+Jakobsoni|mh|||Carl Robert Jakobsoni 30a|||1a1|35c|o
+Kaare puhkemaja|mh|||Suur-Kaare 112|||1ci|2zj|o
+Kauba Apartment|mh||||||19d|32p|o
+Kevade Apartment|ah||||||1a3|2wl|o
+Kirsimäe Maja|mh|||Lossi|||194|32q|o
+Koidu Apartment|mh||||||19s|33x|o
+Kõpu Kõrtsitalu|ah||||||z7|ti|o
+Leola külaliskorter|mh|||Leola 10|||1a1|30o|o
+Lossikambri külaliskorter|mh||||||196|32s|o
+Männimäe Külalistemaja|h|||Riia mnt 52d|71009||14p|2wh|o
+Park Hotell Viljandi|h|4||Johan Laidoneri plats 8|71020||19c|337|o
+Peetrimõisa Villa|h|||Pirni 4|71017||1c3|37j|o
+Pinska külalistemaja|mh||||||15u|2ha|o
+Rehe kodumajutus|mh|||Rehe 18|||1cl|2y3|o
+Saare kodumajutus|mh|||Carl Robert Jakobsoni 57A|||1a2|36x|o
+Sammuli Puhkekeskus|mh||||70109||12g|2zx|o
+Sanderi puhkemaja|mh||||||1dl|35e|o
+Schoss Fellin|h|||Tasuja pst 4|71020||194|31d|o
+Studio apartment|ah|||Tartu|71004||198|35i|o
+Summer apartment|mh|||Hariduse 3|71003||18w|30w|o
+Temple of Harmony in the centre of Viljandi|mh||||||1a1|33d|o
+The Guest Apartment|mh||||||195|33x|o
+VIKK hostel|ah||||||1h3|3iw|o
+Vanalinna apartement|mh||||||1a5|33b|o
+Voodikoht Viljandis|ah||||||19k|38b|o
+Oru Villa|ap||4|Oru 21a|71003||18z|33s|mo
+Fellin Apartment|ap||3|Pikk 11-6|||194|32c|mo
+Ada Johanna Castle Hills Apartment|ap||2|Hariduse 12|71011||18g|30k|mo
+Arkaadia aed|ap||2|Väike-Turu 6b|||19n|32n|mo
+Castle Hills Residence|ap||2|Pikk 20|71003||18t|32x|mo
+Harmonica Apartment|ap||2|Posti 14|||1a3|333|mo
+Lake stay|ap||2|Tartu 31|71004||19g|34y|mo
+Lille Lux Apartment|ap||2|Posti 14|||1a4|332|mo
+Lutsu Apartment|ap||2|Lutsu 8|71003||18x|330|mo
+Mulgi Apartment|ap||2|Posti 14|71007||1a3|335|mo
+Punane Loss|ap||2|Pikk 5|71003||19a|32a|mo
+Posti Old Town Apartment|ap||1|Posti 14|71004||1a4|335|mo
+Appartement touristique (nom non renseigné)|ap|||Munga 4|71003||19b|32h|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1j4|5zj|mo
+Chalet (nom non renseigné)|ch||||||1j8|5zt|mo
+Järvevaatega studio|ap|||Pikk 20a|71003||18r|32u|mo
+Vana Kasiino Apartement|ap||||||1a5|339|mo
+@ee_tartu|58.2|26.5|ee|Tartu
+Hotell Tartu|h||118|Soola 3|51013||1da|1sq|o
+V SpaaHotell|h||86|Riia 2|51004||1d1|1rk|o
+Tamme Hostel|ah||14|Kungla 2e|50403||19w|1nf|o
+Academus Hostel|ah|||Pepleri 14|51003||1ch|1ox|o
+Aleksandri Hotell|h||||||1bj|1u7|o
+Alexander Apartment|mh|||Tähtvere 44|||1fi|1m6|o
+Antonius|h||||||1eb|1pa|o
+Barclay hotell|h||||||1do|1pv|o
+Carolina Guesthouse|mh|||Friedrich Reinhold Kreutzwaldi 15|||1hv|1ha|o
+Citystop|h|||Mõisavahe 21|50707||1b8|24g|o
+Domus Dorpatensis Guest Apartments|mh|||Raekoja plats 1|||1dx|1po|o
+Draakon Hotel|h|||Raekoja plats 2|||1e3|1ph|o
+Hansa hotell|mh|||Aleksandri 46|||1bg|1ui|o
+Hektor Design Hostel|ah|||Riia 26|||1bc|1nm|o
+Hotel Sophia|h|3||Ringtee 75|50501||17m|1dj|o
+Hotell Dorpat|h|||Soola 6|51013||1dn|1sm|o
+Hotell Pallas|h|||Riia 4|||1d2|1r2|o
+Hotell SOHO|h|4||Rüütli 9|51007||1ec|1po|o
+Hugo.Stay|ah|||Raatuse 23|50603||1ek|1sc|o
+Looming|ah|||Kastani 38|50410||1bq|1nj|o
+Lydia hotell|h||||||1dv|1pl|o
+Riia Villa|h|||Riia 117a|50411||19i|1ia|o
+Tampere Maja|h|||Jaani 4|||1el|1p1|o
+Tartu Student Villa|ah|||Tähtvere 48|51007||1fk|1m1|o
+Tartu Üliõpilasküla|ah|||Pepleri 14|51003||1cg|1ow|o
+Terviseks|ah|||Raekoja plats 10|51004||1e4|1px|o
+Tiigi 6 homes|ah|||Tiigi 6|||1d0|1op|o
+Veeriku Villa|h|||Arhitekti 32|||1av|1e7|o
+Vikerkaare|mh|||Vikerkaare 40|51006||1e6|1jg|o
+Villa Margaretha|h|||Tähe 11|||1bu|1qq|o
+Filosoofi 1 Studio Apartments|ap||||||1bm|1oh|mo
+Gildi Apartment|ap|||Gildi 9|||1eg|1pv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kalda tee 70|||1cg|225|mo
+Rare Apartments|ap||||||1el|1tg|mo
+Station Tartu|ap|||Nelgi 13|50412||1bx|1h8|mo
+Tõnisson Apartments|ap||||||1cx|1l7|mo
+@ee_kuressaare|58.0|22.3|ee|Kuressaare
+Georg Ots Spaa Hotell|h||92|Tori 2|93810||1wh|1be|o
+Amante maja|mh||||||1xn|1e0|o
+Arabella|h||||||1zc|1fk|o
+Arensburg Boutique Hotel & Spa|h|||Lossi 15|93816||1xm|1f0|o
+Asa Spa Hotel|h|||Pargi 12|93810||1x2|1cs|o
+B&B Kodumajutus|ah||||||1xt|1h8|o
+Ekesparre Residents Hotell|h|||Lossi 27|93815||1wx|1eb|o
+Grand Rose SPA Hotell|h|||Tallinna 15|93811||1ym|1g4|o
+Hotell Repo|h||||||1yz|1ez|o
+Innu Turismitalu|mh||||||19v|1ki|o
+Johan SPA|h|||Kauba 13|93813||1yi|1er|o
+Linnahotell|h|||Lasteaia 7|93819||1xw|1er|o
+Mardi hotell|h||||||1za|1f3|o
+Ots|mh|||Tuule 31|93816||1ur|1hj|o
+Pärna Guesthouse & Apartments|mh||||||1xf|1fm|o
+SYG Hostel|ah||||||20a|1gx|o
+Spaa Hotell Meri|h|||Pargi 16|93810||1ws|1bz|o
+Spaa Hotell Saaremaa Valss|h|||Ravila 1a|93815||1y0|1bh|o
+Vanalinna võõrastemaja|h|||Kauba 10|93819||1yg|1f0|o
+Must Pärl|ch||||||185|1jn|mo
+Silbernagel Apartment|ch|||Raekoja 2a|93814||1y2|1g6|mo
+Südalinna apartment|ap|||Kiriku 2|93819||1yl|1fd|mo
+@ee_haapsalu|58.8|23.3|ee|Haapsalu
+Endla hostel|ah||9|Endla 5|90504||142|1th|o
+Tiny Marienholm|h||7|Uus-Sadama 25|90502||176|1oo|o
+Baltic Hotel Promenaadi|h||||||16q|1sd|o
+Fra Mare Thalasso Spa|h|||Ranna tee 2|90403||12z|1oa|o
+Hermannuse maja|h|||Karja 1a|90502||155|1u1|o
+Hestia Haapsalu Spa|h|||Sadama 9|90502||168|1sc|o
+Hotell Kongo|h|||Kalda 19|90503||148|1t0|o
+Kassikäpa Villa|h||||||xa|1m5|o
+Luigelahe kodumajutus|mh||||||15c|1vh|o
+Old Hapsal Hotel|h|||Lahe 11|90503||14v|1s2|o
+Päeva villa|h||||||14p|1rk|o
+Reinholdi Majutus|mh|||Friedrich Reinhold Kreutzwaldi 8/1|90504||13n|1tm|o
+Rondo Guesthouse|mh||||||147|1ub|o
+Villa Friedheim|h|||Supeluse 2|||163|1te|o
+Villa Marienholm|h|||Väike-Viigi 10|90502||16o|1qe|o
+Appartement touristique (nom non renseigné)|ap||||||175|1rj|mo
+Ethe Villa Family Home|ap|||Ehte 7|90502||15a|1tc|mo
+KaksTeist|ap|||Karja 12|||14y|1tk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13c|1wz|mo
+Pullapää puhkekeskus|ch||||||139|177|mo
+Villa Frieda|ch||||||15c|1tj|mo
+@ee_otepaa|57.9|26.3|ee|Otepää
+GMP Clubhotel|h|||Tennisevälja 1|||14l|1ax|o
+Hundu|mo||||||16j|1c0|o
+Karupesa Hotell|h||||||16y|1kh|o
+Kesklinna Hotell|h||||||17u|1hz|o
+Kivitalu Country Hotel|h||||||ss|1gn|o
+Maguse Puhkekeskus|mh||||||13v|1j5|o
+Murakas|h|||Munamäe 28|67403||16k|1jk|o
+Nuustaku Villa|h||||||17a|1g0|o
+Nuustaku puhkemajad|mh||||||123|1lx|o
+ReeDe Villa|mh|||Pühajärve tee 3|67403||17a|1hh|o
+Saaremäe|mh|||Saare 8|67405||14w|1cy|o
+Valge Kroon|mh||||||145|1da|o
+Villa Ottilia|mh||||||17e|1fj|o
+Wooden house with sauna and fireplace near forest, lake and SP|mh||||||15w|1e0|o
+Lombi puhkemaja|ch||||||12s|1iw|mo
+Partsilombi puhkemaja|ch||||||12z|1iz|mo
+@ee_vosualevik|59.4|25.6|ee|Võsu alevik
+Rannaliiv|h||11|Aia 5|45501||1cg|2qs|o
+Käsmu puhkemaja|mh||||||1kn|2hf|o
+Külalistemaja Rannamännid|mh||||||1kz|2gi|o
+Laane pansion|mh|||Laane tee 7|45601||1k7|2g3|o
+Lainela puhkeküla|mh||||||1lv|2gh|o
+Palmse külalistemaja|mh||||||v5|2rg|o
+Posti Villa majutus|ah|||Posti 3|||1cu|2sa|o
+Puhkekeskus Vihasoo|mh||||||18r|1s1|o
+Sinisalu puhkemaja|mh||||||1l6|2g9|o
+Sireli puhketalu|mh||||||1k3|2gj|o
+Uustalu kodumajutus|mh||||||1mj|2gb|o
+Vahtra Turismitalu Käsmus|mh||||||1ka|2fp|o
+Viinavabriku külalistemaja|mh||||||vq|2qt|o
+Viinistu Art Hotel|h||||||1wj|16f|o
+Merekalda külalistemaja-apartement|ap||||||1if|2f7|mo
+@ee_narva|59.2|28.0|ee|Narva
+Central|h|3||Lavretsovi 5|20307||1dx|1hg|o
+Elektra|h|||Paul Kerese 11|||1ck|1fx|o
+Europa|h|3||3. Roheline 8|20605||1eg|1db|o
+Hotel “Vanalinn”|h|||Koidula 6|20307||1dg|1k7|o
+Inger|h|3||Aleksander Puškini 28|20306||1e0|1h9|o
+Kangelaste Hostel|ah|||Kangelaste prospekt 2|20605||1e8|1dn|o
+King|h|3||Lavretsovi 9|20307||1dx|1i4|o
+Narva Hotel|h|||Aleksander Puškini 6|||1bt|1j4|o
+Piiri ääres|ah|||Malmi 4-7|||1co|1io|o
+Rooms|ah|||Vaivara 2|20308||1ax|1ju|o
+Sparta|ah|||Hariduse 18b|20306||1eh|1h5|o
+Тетя Рая|mh||||||1fo|1ck|o
+26 Juuli Stuudio|ap||||||1a6|1dh|mo
+@ee_narvajoesuu|59.3|27.9|ee|Narva-Jõesuu
+Merepargi ApartHotel & Cafe|ap||38|Lydia Koidula 13a|29023||148|wd|o
+Algus|mh||||||18j|13t|o
+Laine|mh|||Aia 9|29023||190|11h|o
+Liivarand|h|||Lydia Koidula 21|29023||130|uf|o
+Mereranna|ah|||Aia 17|29023||185|10j|o
+Meresuu Spa & Hotel|h|||Aia 48a|29023||168|z7|o
+Narva-Jõesuu Spa Hotel|h|||Aia 3|29023||196|11x|o
+Noorus spa hotel|h|||Lydia Koidula 19|29023||146|w2|o
+Pohjarannik|h|||Vabaduse 75|29023||151|xp|o
+Veagles|h|||Mäe 26a/2|29022||17o|15v|o
+YES Hotel|h||||||18h|12m|o
+@ee_voru|57.7|26.8|ee|Võru
+Georgi hotell|h||18|Jüri 38a|65610||13z|1k6|o
+Kagu Hostel|ah||10||||13x|1ny|o
+Ränduri külalistemaja|mh||10||||141|1k2|o
+Uma Kuup|mh||10|Lydia Koidula 6|65608||15l|1id|o
+Mõisa Ait|mh||5||||14p|1ir|o
+Villa Margit|mh||3||||16b|1hx|o
+Karikakra B&B|mh||||||tj|1u0|o
+Kubija Hotel and Naturespa|h|||Männiku 43a|65603||vw|1lp|o
+Kuningatalu|mh||||||148|1cq|o
+Tamula hotell|h|||Vee 4|65609||13s|1hj|o
+Võru kodu|ap|||Petseri 35|65610||12z|1jh|mo
+@ee_ummarukula|58.8|24.5|ee|Ummaru küla
+Krantsi Kõrts|mh||||||1hu|229|o
+Parvemaja|mo||||||115|17n|o
+Rapla Ratsakeskuse puhkemaja|mh||||||1ej|26u|o
+A.A.Nauri Külaliskorterid|ap|||Tallinna mnt 43|||1jl|29f|mo
+Chalet (nom non renseigné)|ch||||78423||112|17n|mo
+Parvevilla 1|ch||||78423||112|186|mo
+Parvevilla 2|ch||||78423||111|189|mo
+Parvevilla 3|ch||||78423||111|18b|mo
+Parvevilla 4|ch||||78423||110|18d|mo
+Väike parvemaja|ch||||||10u|18q|mo
+@ee_koguvakula|58.2|22.9|ee|Koguva küla
+Bottengarn Sea|h||4||94724||326|1ct|o
+Aavikunurga|mh||||||1hf|tf|o
+Haikaranpesa B&B|mh||||||2pd|1ka|o
+Metsara B&B|mh||||||2ha|1h4|o
+Oti mõisa maja|mh||||||2c9|18l|o
+Pritsukas|ah||||||2rt|1ec|o
+Tohvri puhkemaja|mh||||||2gm|zu|o
+Maison d'hôtes (nom non renseigné)|mh||||||324|1fe|mo
+Võidu home accommodation|ch||||||2r3|1f8|mo
+@ee_rakvere|59.1|26.2|ee|Rakvere
+AQVA Hotel & Spa|h|||Parkali 4|44308||1ww|17j|o
+Aiakeskuse Hostel|h|||Niine 4|||1z3|1ch|o
+Art Hotell|h|||Lai 18|||1x1|18k|o
+Heinaka Kodu|h||||44313||1yo|1bh|o
+Katariina Külalistemaja|mh||||||1xg|16u|o
+Villa Theresa|mh|||Tammiku 13|44306||1ty|16l|o
+Vinni Hostel|ah||||||1hs|1rc|o
+Wesenbergh|h|||Tallinna 25|44311||1y5|188|o
+Apartments24|ap|||Kooli 1|||1w1|17o|mo
+@ee_kurtnakula|58.9|24.6|ee|Kurtna küla
+Kurtna Sündmuskeskus|h||14||||2it|v1|o
+Mootorrattamuuseumi Puhkemaja|mh||5|Tagadi tee 5|75518||2iy|vv|o
+Lonni|mh||||||1cs|1sh|o
+Männiaru puhkemajad|h||||||2aj|2wf|o
+Põhjala Resort|mh||||||292|2oc|o
+Maison d'hôtes (nom non renseigné)|mh||||||2al|2wb|mo
+Tohi Distillery|ap|||Viljandi mnt 43|||207|1an|mo
+Ülase Vaba Loomise Ruum|ch||||||1u8|1fj|mo
+@ee_paide|58.7|25.3|ee|Paide
+Tass Kohvi B&B|ah||3|Pärnu 75|72715||1fk|1y0|o
+Jahindusklubi hostel|ah||2|Parkali 28a|72717||1fh|256|o
+Kilplaste küla temaatilised kämpingud|mh||||||1ol|4if|o
+Külalistemaja Tõru|h|||Pikk 42|72720||1eo|23q|o
+Paide SPA hotell|h|||Pärnu 6|72712||1fs|22d|o
+Türi külalistemaja|mh||||||sy|z3|o
+Veskisilla Hotell|h||||||xs|14c|o
+P54 Apartment|ap||3|Pärnu 54|72712||1fr|1zq|mo
+@ee_kainaalevik|58.6|22.6|ee|Käina alevik
+Kassari Puhkekeskus|h||||||1g4|1s2|o
+Keldrimäe Külalistemaja|mh||||||1gy|1sl|o
+Lõokese Spa|h|||Lõokese 14|92101||1sf|1a1|o
+Puulaid Puhkemaja|mh||||||1kn|145|o
+Tondilossi öömaja|mh||||||1r0|1d3|o
+Vetsi Tall|mh||||||1gl|1p7|o
+iiUMEKK|mh||||||1gj|1bw|o
+Hôtel (nom non renseigné)|h|||Hiiu mnt 22|92101||1re|1d0|mo
+@ee_salmistukula|59.3|25.1|ee|Salmistu küla
+Kaberneeme puhkemaja|mh||||||1q4|1bq|o
+Laugu külalistemaja|mh||||||1dj|2r0|o
+Puhkekeskus Valkla Rand - Maria|mh||||||1hq|1xi|o
+Salme villa|mh||||||1hr|247|o
+Suurekivi hostel|ah||||||1h9|25s|o
+Hôtel (nom non renseigné)|h||||||15v|26j|mo
+Pedassaare metsamaja|ch||||74629||1nj|25v|mo
+@ee_laagnakula|59.2|27.8|ee|Laagna küla
+Hotel Laagna|h||||40110||1id|1as|o
+1|ch||||40110||1ib|1am|mo
+2|ch||||40110||1i8|1al|mo
+3|ch||||40110||1i6|1al|mo
+4|ch||||40110||1i9|1ah|mo
+5|ch||||40110||1i7|1ag|mo
+6|ch||||40110||1i6|1ac|mo
+@ee_iigastekula|57.5|25.9|ee|Iigaste küla
+Kakulaane Guest Farm|mh||||||2yn|3f8|o
+Kaldavere Turismitalu|mh||||||13s|3ah|o
+Maria Hostel|ah||||||249|11i|o
+Metsis Hotel|h||||||262|15k|o
+Auberge de jeunesse (nom non renseigné)|ah||||68308||2jn|2x5|mo
+Maison d'hôtes (nom non renseigné)|mh||||68308||2jo|2x9|mo
+@ee_laulasmaakula|59.1|24.0|ee|Laulasmaa küla
+Kallaste Talu|mh||||||wj|15y|o
+LaSpa Hotel Laulasmaa|h|||Puhkekodu tee 4|76702||249|1u1|o
+Padise Mõis & Spaa|h||||||zk|13i|o
+Rahusalu Calm|mh||||||29d|1rd|o
+Maison d'hôtes (nom non renseigné)|mh||||||wg|163|mo
+tiny house Airbnb|ap||||||22g|1yn|mo
+@ee_kolgaaablakula|59.4|25.4|ee|Kolga-Aabla küla
+Aablaranna Puhkemaja|mh||||74717||1cq|100|o
+Hara puhkemaja|mh||||||18z|20z|o
+Hara sadama kämpingud|mh||||||1g3|1mq|o
+Klaukse külalistemaja|mh||||||1au|zj|o
+Kuivoja Puhkekeskus|ah||||||1b2|2do|o
+Kärka puhkemajad|mh||||||1jp|2g8|o
+@ee_saaremaakailukakula|58.1|22.5|ee|Saaremaa Kailuka küla
+Aaviku Puhkemaja|mh||||||15p|1bt|o
+Kadakate vahel|h||||||21l|3t7|o
+Lause puhketalu|mh||||||299|2nc|o
+Pähklimäe laagrikeskus|mh||||||132|1bs|o
+Rannamäe kortermajutus|mh||||94127||155|1ol|o
+Sutumatsi turismitalu|mh||||||1eb|1oj|o
+@ee_mustvee|58.6|26.8|ee|Mustvee
+Ankur Hotell|h||||||1wv|13h|o
+Fjodor Maspanov FIE|ah|||Pihkva 26|||1ui|150|o
+Ironi Hostel|ah|||Järve 3|||1wd|14t|o
+Kalameeste maja|h||||||1yl|15u|o
+Kodumajutus Eva Juures|ah||||||1es|1cr|o
+Mustvee Kortermajutus|ah|||Pihkva 107a|49604||1sv|14c|o
+@ee_tapa|59.1|25.7|ee|Tapa
+Hansu Tõnu|mh||||||11v|15v|o
+Kulbi Hostel|ah|||Pikk 51/1|45106||17n|234|o
+Külaliskorter|mh|||Pikk 21|||18n|21k|o
+Külalistemaja Willa de Johanna|h||||||19f|20k|o
+Pariisi puhkeküla|mh||||||1b4|3i0|o
+Tapa Männikumäe puhkemaja|ch|||Karja 4|45106||18a|1tp|mo
+@ee_ninakula|58.4|27.1|ee|Nina küla
+Kalamehe farm guesthouse|mh||||||1i9|tg|o
+Nina Kordon|mh|||Kooli 1|60212||1m6|sl|o
+Nina guard station (Kordon) guesthouse|mh||||||1m5|sl|o
+Nina guesthouse|mh||||||1lk|tz|o
+Nina strawbale cabins|mh||||||1ja|um|o
+Vaino Turismitalu|mh||||||1kz|uh|o
+@ee_toolamaakula|57.9|27.2|ee|Toolamaa küla
+Rosma Mill Holiday Hous|h||||||1em|2mp|o
+Räpina Hotell|h||||||1ko|1y9|o
+Haudamäe külaliskorter|ap||||||1io|20o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2u8|sn|mo
+Meelva metsamaja|ch||||64423||1od|1ap|mo
+@ee_maardu|59.3|24.8|ee|Maardu
+Aharon|ah|||Pirnipuu pst 27|||1d7|11k|o
+Atoll|ah|||Vana-Narva mnt 28h|74114||16p|189|o
+Euro Hostel|ah|||Kroodi 6|||175|1l1|o
+Gabriel|ah|||Kallasmaa 3|74111||1d3|1n1|o
+Hostel Fortuna|h|||Haigla 2a|74116||1cp|1p3|o
+@ee_rougealevik|57.6|26.8|ee|Rõuge alevik
+Ala-Rõuge|mh||||||106|w6|o
+Ala-Rõuge külalistemaja|mh||||||103|vt|o
+Kanarbiku turismitalu|mh||||||12q|ve|o
+Mäe turismitalu|mh||||||129|u9|o
+Rõuge Suurjärve Külalistemaja|mh|||Metsa 5/1|66201||10l|y4|o
+@ee_maeseljakula|58.2|25.9|ee|Mäeselja küla
+Jõesuu puhkeküla|mh||||||1f5|1tf|o
+Kuldne Rand Puhkemaja|mh||||||1m4|14u|o
+Veldemani Puhkemaja|mh||||||1m6|12r|o
+Saare-Toominga|ap||||||11n|1zv|mo
+Sääniku talu puhkekeskus|ch|||1|61308||zi|3dp|mo
+@ee_johvi|59.2|27.3|ee|Jõhvi
+Jõhvi Sotsiaalmaja|mo||||||16a|vz|o
+Nele|ah||||||162|vo|o
+Neptun Hotel & Pub|h|||Narva mnt 139|||18w|15y|o
+Pääsuke|h|||Põllu 10|41531||18s|yx|o
+Wironia|h||||||183|um|o
+@ee_anglemakula|59.0|23.6|ee|Änglema küla
+Lootuse SPA puhkemaja|mh||||||17h|157|o
+Pedase Hotel|h||||||23h|2b7|o
+Puuna öömaja|mh||||76022||1wu|20y|o
+Rätsepa turismitalu|mh||||||1qo|32f|o
+Uneallika puhketalu|mh||||||1m7|36e|o
+@ee_nurmekula|58.3|24.3|ee|Nurme küla
+Linnamehe külalistemaja|mh||7||||1co|37l|o
+Nurmeveski Külalistemaja|mh|||1|85004||14q|1jo|o
+Uueda|h||||||18d|1t0|o
+Maison d'hôtes (nom non renseigné)|mh||||||2px|1f6|mo
+@ee_vergikula|59.4|25.9|ee|Vergi küla
+Vergi Sadama Restoran Wirkes' ja Butiikhotell|h||4|Sadama tee 51|45404||1jl|1jo|o
+Toomarahva|mh||||||1ev|1ms|o
+Vergi Maja|mh||||||1j9|1f1|o
+Motel (nom non renseigné)|mo||||||1i9|1f8|mo
+@ee_kardla|58.8|22.4|ee|Kärdla
+Posti Hostel|mh|||Posti 13|||1ki|2q4|o
+Hiiumaa Family Apartments|ap||3|Vabaduse 9|92411||1jo|2nl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1iw|2o6|mo
+Randmäe OÜ|ch||||||1sq|1eu|mo
+@ee_sandrakula|58.3|24.8|ee|Sandra küla
+Sleeping Tipi|ah||||||2h8|1az|o
+Soomaa Puhkeküla|mh||||||1ab|1fy|o
+Karuskose metsavahi metsamaja|ch||||71309||16u|1q8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10i|1s3|mo
+@ee_lounakula|59.4|24.4|ee|Lõunaküla
+Naissaare Turismi- ja Puhkekeskus|mh|||Männiku tee 2a|74022||17r|156|o
+Naissaare külalistemaja|mh||||||130|14x|o
+Hôtel (nom non renseigné)|h|||Männiku tee 22|74022||12z|14y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17r|157|mo
+@ee_linakula|58.0|23.8|ee|Linaküla
+Kastani kodumajutus|mh|||Kastani talu|88005||13s|1b5|o
+Tolli|mh||||||16s|1kl|o
+Uibu turismitalu|mh||||||126|1m7|o
+Maison d'hôtes (nom non renseigné)|mh||||||139|1mp|mo
+@ee_valgesookula|58.0|26.9|ee|Valgesoo küla
+Taevaskoja Salamaa puhkemaja|mo||||||t6|12i|o
+Viinavabrik|mh||||||18w|28h|o
+Maison d'hôtes (nom non renseigné)|mh||||||18y|29z|mo
+Otteni metsamaja|ch||||63226||u6|1a3|mo
+@ee_kivikula|58.7|23.3|ee|Kiviküla
+Altmõisa Külalistemaja|mh||||||w1|1ym|o
+Pusku Turismitalu|mh||||||1hr|17r|o
+Tooraku|h||||||1fw|16y|o
+Topu Puhkemaja|mh||||90433||14v|1j7|o
+@ee_kallaste|58.5|27.0|ee|Kallaste
+Anna kodumajutus ja kohvik|mh|||Võidu 57|||18g|19l|o
+Kallaste - Laguun Peipus Lake Hostel|ah||||||1ac|19z|o
+Peipsi Lake house|mh||||||172|19f|o
+Red Sands|ch||||||180|19l|mo
+@ee_koppelmaakula|59.0|24.2|ee|Koppelmaa küla
+Endla Turismitalu|mh||||76410||219|2ph|o
+Laitse Loss|mh||||||1il|1g7|o
+Lepiku külalistemaja|mh|||Kabila küla, Saue vald|76311||1q7|1vz|o
+Sambliku Treehouse|ch|||Sambliku, Koppelmaa küla, Saue vald, Harjumaa|||21x|2jj|mo
+@ee_jeedaskula|57.6|27.1|ee|Jeedasküla
+Jõeveere|ah||||||1m4|1y3|o
+Kotkapesa külalistemaja|mh|||3|65212||y4|1do|o
+Setomaa Turismitalo|mh||||||12x|2jv|o
+Tabina|mh||||||1nr|1pd|o
+@ee_palamuse|58.6|26.4|ee|Palamuse
+Mokko Country Hotel|h||||||ry|12p|o
+Udu talu|mh||||||sw|19o|o
+Veski Külalistemaja|h||||||1qh|1he|o
+Voore Puhkekeskus|mh||||||y6|2r0|o
+@ee_mandjalakula|58.1|22.2|ee|Mändjala küla
+Saaremaa Rannahotell|h|3|36||93871||v3|wu|o
+Daissy Puhkemaja|mh|||1|||w3|x6|o
+Hôtel (nom non renseigné)|h||||||wa|1hy|mo
+@ee_janedakula|59.1|25.5|ee|Jäneda küla
+Jäneda Aidahotell|h||12||73602||13y|1f2|o
+Nelijärve Puhkekeskus|ah|||Nelijärve 4|||1a5|15f|o
+Maison d'hôtes (nom non renseigné)|mh||||73602||14d|1e2|mo
+@ee_moisakula|57.9|25.0|ee|Mõisaküla
+Kupee|ah||4|Kesk 1|||1hk|1g7|o
+Abja kooli õpilaskodu|ah||||||1qk|2tf|o
+Maison d'hôtes (nom non renseigné)|mh||||||1qx|2q7|mo
+@ee_ulgasekula|59.4|24.9|ee|Ülgase küla
+Veer|h||4|Nuki tee 10|||te|1gc|o
+Kiini|mh||||||1bh|2fr|o
+Ruhe Rannamaja|mh||||||10h|20a|o
+@ee_leisialevik|58.4|22.4|ee|Leisi alevik
+Oitme Hostel|ah||||||1c1|2jr|o
+Willa Inga|h|||Kuressaare mnt 4|94202||1be|26p|o
+Hôtel (nom non renseigné)|h||||||2ac|1cp|mo
+@ee_polva|57.9|26.9|ee|Põlva
+Pesa|h|||Uus 5|||16m|14x|o
+Põlva Maarja koguduse külalistetoad|mh||||||17o|19c|o
+Maison d'hôtes (nom non renseigné)|mh|||Johannes Käisi 5|||16z|15i|mo
+@ee_veneverekula|58.4|25.6|ee|Venevere küla
+Eistvere Manor Accomodation|h||||||2a5|12b|o
+Venevere puhkeküla|mh||||70511||1jm|10k|o
+Chalet (nom non renseigné)|ch|||2|70511||1ji|10v|mo
+@ee_lodjakula|58.0|24.7|ee|Lodja küla
+Oraveski talu|mh|||1|86210||13p|1dk|o
+RMK Lodja Jahimaja|mh||||86210||197|1db|o
+Maison d'hôtes (nom non renseigné)|mh||||86210||13m|1dl|mo
+@ee_maranakula|58.0|24.8|ee|Marana küla
+Aasa puhkemajad|mh|||Tihemetsa — Kärsu|86208||1gs|21h|o
+Külalistemaja|ah||||||157|172|o
+Kilingi-Nõmme metsamaja|ch||||86211||15z|120|mo
+@ee_kiidikula|57.6|26.7|ee|Kiidi küla
+Ala-Kiidi|mh||||66234||14n|1j4|o
+Lätte turismitalu|mh||||||19m|1d3|o
+Rohtlätte turismitalu|mh||||||1dh|1ga|o
+@ee_loonakula|58.2|21.9|ee|Loona küla
+Anni Turismitalu|mh||||||1pe|wa|o
+Loona mõisa peahoone|mh||||93431||10x|xs|o
+Kase Puhkekyla|ch|||Kärla — Karujärve 1|||1b1|2km|mo
+@ee_rannakula|58.6|26.9|ee|Ranna küla
+Ardae Villa|h||||||16k|1c0|o
+Järve Holiday Village|ah||||49417||vf|1qp|o
+Rannamõisa Puhkeküla|h||||49417||11d|1hr|o
+@ee_poltsamaa|58.5|25.8|ee|Põltsamaa
+Carl Schmidti Maja|h|||Kesk 4|48105||16w|1dg|o
+Heleni Maja|mh|||Pajusi mnt 12|48106||18z|1bb|o
+WPark - Wakehouse Glamping|mh||||||wy|1gr|o
+@ee_torva|57.8|25.7|ee|Tõrva
+De Tolly Hotel|h|||Karja 6|||1jo|1sx|o
+Pigilinna|h|||Valga 17|68605||1ju|1qr|o
+Udumäe Puhketalu|mh||||||1j9|18w|o
+@ee_leesikula|59.4|25.4|ee|Leesi küla
+Dharma puhkekeskus|mh||||||1yr|272|o
+Kelluka puhkemaja|mh||||||1z1|27b|o
+Leesikalda puhkemaja|mh|||1|74704||1i4|sw|o
+@ee_elva|58.0|26.3|ee|Elva
+Elva Apartments|mh|||Pikk 2|61505||1qg|xd|o
+Varimõisa puhkemajad|mh||||||1ii|19r|o
+Verevi motell|mo||||||1r9|sf|o
+@ee_kardekula|58.7|25.8|ee|Kärde küla
+Rätsepa Talu|mh||||||2fi|1hc|o
+Vao Guesthouse|mh|||Soo tee 2|||1tl|1cp|o
+Endla metsamaja|ch||||48415||18t|34u|mo
+@ee_norrbykula|58.8|23.0|ee|Norrby küla
+Hosby Päkapikumaja|mh||||||1cp|2v4|o
+Vormsi Holiday Inn Hanase|mh||||91308||1n0|2pb|o
+Sonja talu|ch||||||1hs|14z|mo
+@ee_ikla|57.7|24.2|ee|Ikla
+Ikla Hostel|ah||||||1dg|1et|o
+Krapi|mh||||||1r8|1ht|o
+Teeveree kämping|ch||||||1lo|1dp|mo
+@ee_kareverekula|58.2|26.2|ee|Kärevere küla
+Ilmatsalu|mo|||Järve tee 15|61401||1gj|2rs|o
+Kärevere Teemaja|mh|||Tartu mnt 12|60603||1rv|26u|o
+Mukdeni Puhkemaja Majutus|mh||||||27z|15o|o
+@ee_koverakula|57.7|27.3|ee|Kõvera küla
+Ilmaveere|h||||||uz|151|o
+Päikseranna puhkemaja|mh||||||1kj|1o2|o
+Kõverajärve metsamaja|ch||||64115||1k6|1nz|mo
+@ee_purkukula|58.5|24.5|ee|Purku küla
+Kaisma Suurjärve Puhkeala|mh||||||1ig|1h5|o
+Purku Keskus|mh||||||2yj|260|o
+Valgusmaja|ch||||78401||2y7|254|mo
+@ee_kurukula|58.8|27.1|ee|Kuru küla
+Kalda talu|ah||||41009||1ib|1b1|o
+Kuru Villa|ah||||41009||1id|1aj|o
+Peipsi Puhkemajad OÜ|ah|||Kala tee 8|41009||1hy|16n|o
+@ee_paatsalukula|58.3|23.5|ee|Paatsalu küla
+Kapteni maja|mh||||88204||1r1|1d5|o
+Paatsalu puhkekeskus|mh||||88204||1qg|1dl|o
+Ranna Motel|h||||||11b|1ej|o
+@ee_alajoekula|58.9|27.3|ee|Alajõe küla
+Katarina|ah||||41001||un|148|o
+Mäe|ah||||41001||tz|152|o
+Okka Puhkemaja|ah||||41001||uc|12x|o
+@ee_tuhalaanekula|58.0|25.4|ee|Tuhalaane küla
+Kopra Talu|mh||||71056||1d3|1ny|o
+Luuka puhkemaja|mh||||||sk|182|o
+Mellini Puhkekeskus|ah||||||vt|sq|o
+@ee_selistekula|58.1|23.9|ee|Seliste küla
+Lillelaager|mh||||88103||1gi|14h|o
+Maria Talu|mh||||||1it|205|o
+Ojako külalistemaja|mh||||||1fx|2th|o
+@ee_viitinakula|57.5|26.6|ee|Viitina küla
+Loodus-õppe Keskuse Majutus|ah||||||10o|1bf|o
+Saarlase Külalistemaja|mo||||||1gg|28m|o
+Viitina Puhkemaja|ah|||2|66711||1h8|2o0|o
+@ee_lobotkakula|57.8|27.5|ee|Lobotka küla
+Luige metsamaja|ch||||64012||15j|z6|mo
+Värska metsamaja I|ch||||64012||14w|11f|mo
+Värska metsamaja II|ch||||64012||14x|115|mo
+@ee_toila|59.3|27.4|ee|Toila
+Meretare|h||||||w5|wg|o
+Pühajõe Puhkemaja|mh||||||xh|13c|o
+Toila Spa Hotell|h|||Ranna 12|41702||yu|vl|o
+@ee_haanjakula|57.6|26.9|ee|Haanja küla
+Mooska talu|mh||||||10l|17k|o
+Vaskna turismitalu|mh||||||up|1b9|o
+Vällamäe metsamaja|ch||||65101||10y|1b0|mo
+@ee_valastekula|59.3|27.0|ee|Valaste küla
+Ontika|mh||||||11w|2b4|o
+Saka Cliff Hotel & SPA|h||||30103||129|1dp|o
+Valaste hostel|ah||||41557||13r|2lb|o
+@ee_vidrukakula|58.7|23.7|ee|Vidruka küla
+Paepealse turismitalu|mh||||||1df|2xs|o
+Palivere mõisa peahoone|ah|||Mõisa tee 4|90818||25w|1ag|o
+Rehe turismitalu|mh||||||322|2bg|o
+@ee_ruusmaekula|57.5|26.9|ee|Ruusmäe küla
+Plaani Lodge|mh||||||1c1|1ee|o
+Rogosi mõisa peahoone|h|||Tammiku tee 13|65102||11s|1g6|o
+Suhka turismitalu|mh||||||1eu|1o8|o
+@ee_koljalakula|59.2|26.8|ee|Koljala küla
+Tuhamäe Hostel|ah||||43135||1a6|172|o
+Rosi Puhkemaja|ch||||43135||1cd|12i|mo
+Tuhamäe Hosteli puhkemaja|ch|||1|43135||1aa|16z|mo
+@ee_taageperakula|57.8|25.5|ee|Taagepera küla
+Lossispaa Wagenküll|h||75||68502||1hn|19u|o
+Kivimäe turismitalu|mh||||||1hl|1bs|o
+@ee_otepaakula|57.9|26.4|ee|Otepää küla
+Cantervilla Loss Pikajärvel|h||22||63410||1b9|1hg|o
+Villa Müllerbeck|h||||67412||18w|xb|o
+@ee_keibukula|59.1|23.5|ee|Keibu küla
+Ristna sadama külalistemaja|mh||17||76019||1b8|1w7|o
+Nõva hostel|ah||||||xe|1ir|o
+@ee_haeskakula|58.6|23.5|ee|Haeska küla
+Haeska mõisa peahoone|mh||11||90407||1g5|19c|o
+Tuulingu|mh||||||1dw|18f|o
+@ee_penukula|57.8|24.3|ee|Penu küla
+Atsikivi Puhketalu / Holiday Center|mh||10|Atsikivi Puhketalu|86014||1hc|1c7|o
+Lemmeranna|mh||||||1c2|tx|o
+@ee_salme|58.0|22.1|ee|Salme
+Läätsa Holiday Homes|mh||10||||14k|14y|o
+Sõrve külalistemaja|mh|||Sõrve mnt|||19f|169|o
+@ee_viimsi|59.4|24.7|ee|Viimsi
+Viimsi Peokeskus - Birgitta külalistema|mh||9||||sd|11h|o
+Tallinn Viimsi SPA|h|||Randvere tee 11|74001||ty|101|o
+@ee_raigastverekula|58.4|26.4|ee|Raigastvere küla
+Jaama puhkemaja|ah||3||49116||1cq|20e|o
+Maison d'hôtes (nom non renseigné)|mh||||||18d|1fq|mo
+@ee_palukula|58.8|24.7|ee|Paluküla
+Maidla Nature Resort|h||3||||1xr|1id|o
+Paluküla Puhkemaja|ch||||79019||tx|2j8|mo
+@ee_tahulakula|58.2|22.4|ee|Tahula küla
+Hôtel (nom non renseigné)|h||||||1br|23l|mo
+Tahula Puhkemaja|ch||||93856||rz|1hl|mo
+@ee_kurnakula|59.2|24.7|ee|Kurna küla
+Üksik Rüütel|h|||Õlleköögi tee 10|75307||12q|133|o
+Hôtel (nom non renseigné)|h||||||17f|1i6|mo
+@ee_pangakula|58.4|22.1|ee|Panga küla
+Kliff Butiik|mh||||93634||1ag|1k9|o
+Maison d'hôtes (nom non renseigné)|mh||||||12s|z1|mo
+@ee_kavandikula|58.5|22.7|ee|Kavandi küla
+Ansumardi Turismitalu|mh||||94655||si|11h|o
+Chalet (nom non renseigné)|ch||||||vj|1n0|mo
+@ee_vihulakula|59.4|25.9|ee|Vihula küla
+Vihula mõisa tõllakuur|h|||13|45402||14j|26l|o
+Hôtel (nom non renseigné)|h|||Mõisa 3|||12a|1fj|mo
+@ee_vasaverekula|59.1|27.4|ee|Vasavere küla
+Niinsaare Puhkekeskus|ah||||||15a|12l|o
+Maison d'hôtes (nom non renseigné)|mh|||3|41215||1gp|181|mo
+@ee_iklakula|57.7|24.2|ee|Ikla küla
+Motel (nom non renseigné)|mo||||86005||1cx|1f8|mo
+Uue-Jaani talu puhkemaja|ch|||Kiviaia|86005||1bw|1lk|mo
+@ee_pudisookula|59.4|25.4|ee|Pudisoo küla
+Annenhof puhkemaja|mh|||1|74626||ww|17c|o
+Projekt-kodu ökohostel|mh||||||16s|21a|o
+@ee_ardualevik|59.0|25.2|ee|Ardu alevik
+Ardu Grill|mh|||Tallinna mnt 1|75001||si|181|o
+Paunkula Puhkemaja|mh||||||wl|1cu|o
+@ee_rutjakula|59.4|26.2|ee|Rutja küla
+Arma Ratsatalu|mh|||2|45451||155|1d3|o
+Toolse Puhkeküla|h|||Võle — Vainupea — Kunda|45443||yw|206|o
+@ee_jamejalakula|58.2|25.4|ee|Jämejala küla
+Auksi motell|mo||||||232|1hg|o
+Sakala holiday home|ch|||Sakala pst 1|71024||1fe|1hm|mo
+@ee_viisukula|58.1|25.5|ee|Viisuküla
+Holstre-Polli Spordi- ja Puhkekeskus|h||||69607||1ew|19o|o
+Järveveere Puhkekeskus|h||||||213|3l6|o
+@ee_suuresadamakula|58.7|22.7|ee|Suuresadama küla
+Hotel Heltermaa|h||||||19z|2og|o
+Ungru|mh|||3|92346||25c|1jb|o
+@ee_paslepakulapasklep|58.9|23.3|ee|Paslepa küla / Pasklep
+Hundiaugu|mh||||91204||z4|1ga|o
+Saare mõis|mh||||||xy|22b|o
+@ee_nohipalokula|57.8|27.2|ee|Nohipalo küla
+Ilumetsa metsamaja|ch||||64216||17g|169|mo
+Päikeseloojangu metsamaja|ch||||64216||14m|10d|mo
+@ee_saugaalevik|58.3|24.2|ee|Sauga alevik
+Kapten Krantz|mh|||Pae 2a/1|85008||wc|28c|o
+Villa Bach|ap||||||t6|172|mo
+@ee_luganusealevik|59.2|26.9|ee|Lüganuse alevik
+Rando ja Kärdi juures|mh|||Kirikumõisa tee 2|||1dj|13r|o
+Karukella Puhkemaja|ch|||Papli 7b|43301||1d5|12y|mo
+@ee_pajusikula|58.6|25.8|ee|Pajusi küla
+Katariina Külalistemaja|mh||||48224||tr|12j|o
+Morisoni Sepi- ja Grillkoda|mh||||48224||ts|12s|o
+@ee_kauksikula|58.8|27.1|ee|Kauksi küla
+Kauksi Motell OÜ|ah||||||1hk|zf|o
+Kauksi Rand|ah|||3|41008||1gm|zv|o
+@ee_intsukula|58.1|25.4|ee|Intsu küla
+Kivi Turismitalu|ah||||||1j3|171|o
+Männiku metsatalu|mh|||1|69611||1j1|1ge|o
+@ee_paikusealev|58.2|24.5|ee|Paikuse alev
+Klaara-Manni puhkemaja|mh||||||22z|28e|o
+Reiu Holiday Centre|h|||Jõekalda tee 13|||18j|te|o
+@ee_rebastekula|57.8|26.5|ee|Rebaste küla
+Roosu Talu|h||||||tk|1xl|o
+Kooraste metsamaja|ch||||63120||16w|u1|mo
+@ee_peedergakula|58.4|22.4|ee|Peederga küla
+Sõru puhkeküla|mh||||||2c1|zl|o
+Laugu metsavahi metsamaja|ch||||94246||170|1d1|mo
+@ee_ongukula|58.7|22.3|ee|Õngu küla
+Viinaköök|mh||||||26g|1ba|o
+Leemeti metsamaja|ch||||92059||1bn|1a4|mo
+@ee_kablikula|57.8|24.3|ee|Kabli küla
+Lepanina Hotell|h||||86002||1hd|wx|o
+Tuisuliiva Puhkemaja|mh||||86002||1n5|152|o
+@ee_kolgaalevik|59.2|25.5|ee|Kolga alevik
+Leppoja Puhkekeskus|mh||||||1gi|1yv|o
+Viru Raba|ah|||1|74602||296|ui|o
+@ee_raugikula|58.5|23.1|ee|Raugi küla
+Muhu veinimaja|mh||||||15g|1k9|o
+Linnulennu Holiday house|ch|||Linnulennu|94759||175|1bq|mo
+@ee_murikula|58.0|25.5|ee|Muri küla
+Loodus BioSpa|h||||62208||359|a81|o
+Nuutsaku Puhkekeskus|mh||||71054||1jb|zf|o
+@ee_nommeotsakula|58.7|24.2|ee|Nõmmeotsa küla
+Luhtre Turismitalu|mh|||1|78242||1gf|29v|o
+Saare Camping|mh||||||1j2|tr|o
+@ee_riksukula|58.0|21.8|ee|Riksu küla
+Muhu|mh||||93330||1ir|1zu|o
+Pilguse Residency & Restaurant|h||||||20d|1eh|o
+@ee_padastekula|58.4|23.1|ee|Pädaste küla
+Muhu Namaste|h||||||15b|1mn|o
+Pädaste mõisa peahoone|h||||94716||15s|1e8|o
+@ee_tiidukula|57.6|26.8|ee|Tiidu küla
+Oruvilla|h|||1|66296||yz|zy|o
+OÜ Tamme puhkemaja|mh||||||11b|1iw|o
+@ee_lohusuualevik|58.7|26.8|ee|Lohusuu alevik
+Peipsi Lained|ah||||||1jj|1ea|o
+Torioja Ltd.|ah|||Jõe 12|42001||1xq|1xj|o
+@ee_remnikukula|58.9|27.3|ee|Remniku küla
+Puhkebaas Suvi|h||||41004||uw|1j0|o
+Remniku Holiday Centre|ah|||Pihlaka tee 3|41004||v2|1qm|o
+@ee_ruukula|59.2|25.0|ee|Ruu küla
+Raasiku Hotell|h||||||1ac|1db|o
+Puhkemaja ÖÖD Mirror House|ch|||Jõeranna tee 7|74223||1wy|1gv|mo
+@ee_podramotsakula|57.4|27.0|ee|Põdramõtsa küla
+Vetevana Turismitalu|mh||||||1fz|1gt|o
+Pullijärve metsamaja|ch||||65025||1m4|1mt|mo
+@ee_pusikula|58.5|27.0|ee|Pusi küla
+Pusi Puhkemaja|mh||||60217||14j|1av|o
+Willipu Külalistemaja|mh||||60217||146|1a8|o
+@ee_kudemakula|58.3|22.1|ee|Küdema küla
+Ranna Villa|mh|||1|93622||1fi|1ct|o
+Rmk|h||||||192|122|o
+@ee_rannapungerjakula|58.8|27.0|ee|Rannapungerja küla
+Rannapungerja Pioneeri Guesthouse|ah||||42208||1es|1b5|o
+puhkekeskus|mo||||42208||1h7|1b5|o
+@ee_soinastekula|58.2|26.6|ee|Soinaste küla
+Rehe Hotell|h|||Linnavere tee 3|61709||11b|u1|o
+Tartu Kutsehariduskeskuse Hotell|h|||Kopli 1C|||15h|vt|o
+@ee_viirakula|57.8|27.0|ee|Viira küla
+Saarjärve puhkemaja|mh||||64224||1iy|1ae|o
+Saarjärve saunamaja|mh|||1|64224||1is|1aj|o
+@ee_mardikula|57.8|26.2|ee|Märdi küla
+Sangaste Rukki maja|mh||||||ys|z9|o
+Väike-trommi talu|mh||||67311||1bx|1np|o
+@ee_alatskivialevik|58.5|27.0|ee|Alatskivi alevik
+Sepikoja külalistemaja|mh|||Hirveaia 8|60201||sh|118|o
+Willipu guesthouse|mh||||||sk|132|o
+@ee_suislepakula|58.0|25.8|ee|Suislepa küla
+Vehendi motell|mo||||||1qa|2k1|o
+Suislepa Puhkemajad|ch|||Aia 16|69703||15h|1dy|mo
+@ee_truutakula|57.8|26.4|ee|Truuta küla
+Truuta puhkemaja|mh||||67302||1dz|1bm|o
+Vidrike puhkemaja|mh||||||1h6|125|o
+@ee_uulukula|58.1|24.4|ee|Uulu küla
+Viisnurga|h||||86502||1g7|1ct|o
+White House|mh|||Laadi tee 6|86502||1dx|1el|o
+@ee_palutajakula|57.9|26.6|ee|Palutaja küla
+Käbliku Puhkemajad|h||16|Käbliku talu|63506||1ih|182|o
+@ee_puhajoekula|59.3|27.4|ee|Pühajõe küla
+Motovilla|h||13||41716||t5|135|o
+@ee_liimalakula|59.3|26.8|ee|Liimala küla
+Tulivee villa|h||9||43306||11q|1gy|o
+@ee_hiiessaarekula|58.8|22.7|ee|Hiiessaare küla
+Roograhu sadama hotell|h||5||92335||1jh|wx|o
+@ee_kambjaalevik|58.1|26.5|ee|Kambja alevik
+Hôtel (nom non renseigné)|h|||Võru mnt 2f|62034||12o|1gp|mo
+@ee_rooglaiukula|58.5|23.3|ee|Rooglaiu küla
+Algallika|mh||||90115||1fe|1ji|o
+@ee_saastnakula|58.6|23.4|ee|Saastna küla
+Anne's Cottage|mh|||1|90233||z5|16z|o
+@ee_ranialevik|58.2|26.5|ee|Räni alevik
+Askari puhkemaja|mh|||Maakivi 6|61708||17x|19h|o
+@ee_avinurmealevik|58.8|26.7|ee|Avinurme alevik
+Avinurme Hostel|ah|||Võidu 8|42101||1fh|1a9|o
+@ee_jogeva|58.6|26.2|ee|Jõgeva
+Coop Hotell Jõgeva|h|||Suur 11|48306||14j|1ii|o
+@ee_dirhami|59.1|23.3|ee|Dirhami
+Dirhami külalistemaja|mh||||91214||tz|1ip|o
+@ee_kivioli|59.2|26.8|ee|Kiviõli
+Everest Kiviõli Hostel|ah|||Vabaduse pst 21a|43125||18o|1am|o
+@ee_kodaverekula|58.5|27.0|ee|Kodavere küla
+Hansu Homestay|ah||||49407||1i9|12s|o
+@ee_sillamae|59.2|27.6|ee|Sillamäe
+Hotel Krunk Sillamäe|h|||Kesk 23|40231||1ij|18l|o
+@ee_mannikukula|59.2|24.5|ee|Männiku küla
+Jägerhof|h|||Trapi tee 3|75511||11v|1gq|o
+@ee_autres|58.8|21.9|ee|Estonie
+Kalana Puhkeküla|ch||||||xz|17l|mo
+@ee_kopukula|58.6|26.1|ee|Kõpu küla
+Kase Turismitalu|mh|||1|48208||13j|16m|o
+@ee_tubalakula|58.8|22.6|ee|Tubala küla
+Katri Külalistemaja|mh||||92311||16o|1cd|o
+@ee_iisakuvald|58.9|27.1|ee|Iisaku vald
+Kauksi Puhkemaja|mh||||41008||tt|13m|o
+@ee_tallin|59.3|24.7|ee|Tallin
+Kelluka külalistemaja|h|||Kelluka tee 11|12014||17f|1dv|o
+@ee_orukula|58.9|23.6|ee|Oru küla
+Kiige turismitalu|mh||||91008||t7|u0|o
+@ee_peetrialevik|59.2|24.7|ee|Peetri alevik
+Krati Apartment Hostel|ah|||Krati tee 1|||1g6|yv|o
+@ee_kuremaekula|59.1|27.4|ee|Kuremäe küla
+Kuremäe Apteegi Kohvik & Hostel|ah||||41201||sd|11g|o
+@ee_uuskula|58.9|27.2|ee|Uusküla
+Kurro loodusspaa|h|||Männiku tee 1|41006||sa|wp|o
+@ee_herjavakula|58.8|23.5|ee|Herjava küla
+Käbi Külalistemaja|mh||||90453||14z|16w|o
+@ee_kaatsikula|58.1|26.6|ee|Kaatsi küla
+Külalistemaja Tõllaratas|mh||||62001||w4|185|o
+@ee_lihula|58.5|23.7|ee|Lihula
+Lihula Hostel|ah|||Tallinna mnt 19|90303||1g8|11k|o
+@ee_ruhnukula|57.7|23.1|ee|Ruhnu küla
+Liise Talu Ruhnu saarel|h|||Liise talu|93001||tf|13b|o
+@ee_lustiverekula|58.5|25.9|ee|Lustivere küla
+Lustivere Tervisetare|mh|||Kooli tee 1|48032||19e|1he|o
+@ee_arulakula|57.9|26.2|ee|Arula küla
+Lutsu turismitalu|mh||||67411||103|1fo|o
+@ee_sahargukula|58.9|26.9|ee|Sahargu küla
+Matsu Talu|ah|||1|42130||14p|11n|o
+@ee_tollikula|58.2|23.9|ee|Tõlli küla
+Merelaiu Puhkeküla|mh||||88119||t6|ye|o
+@ee_varnjaalevik|58.3|27.1|ee|Varnja alevik
+Mesi Tare Kodumaja|mh|||Kesk 119|60305||1ea|13j|o
+@ee_merikula|59.2|27.8|ee|Meriküla
+Mesipesa|mh|||Mesitiigi|29025||1i0|15w|o
+@ee_maetagusealevik|59.1|27.1|ee|Mäetaguse alevik
+Mäetaguse hotell & spa Meintack|h|||Pargi 1|||yo|1he|o
+@ee_laiakula|59.3|24.8|ee|Laiaküla
+Pirita 314 Hotel|mh|||Pärnamäe tee 4|74008||18t|tc|o
+@ee_puisekula|58.6|23.3|ee|Puise küla
+Puise Nina Guesthouse|mh|||2|90420||19s|16a|o
+@ee_puhajarvekula|57.9|26.3|ee|Pühajärve küla
+Pühajärve Spa Hotell|h|3||1|67414||14s|19d|o
+@ee_pihalikula|59.0|24.4|ee|Pihali küla
+Pühali Hea Elu Keskus|mh|||Sõeru talu|79703||12z|1i5|o
+@ee_raadialev|58.2|26.6|ee|Raadi alev
+Raadimõisa Hotell|h|||Mõisavärava 1|60534||1jh|123|o
+@ee_raadnakula|58.8|27.0|ee|Raadna küla
+Raadna puhkekeskus|ah||||42004||1c1|13m|o
+@ee_laanemaa|59.0|23.4|ee|Läänemaa
+Roosta puhkekeskus|ah|||Elbiku, Lääne-Nigula vald|91202||181|xa|o
+@ee_sakualevik|59.1|24.5|ee|Saku alevik
+Saku Mõis|h|||Juubelitammede tee 4|||1j9|1ac|o
+@ee_saue|59.2|24.4|ee|Saue
+Saue Mõis|mh|||Pärnasalu 38|||yo|1a0|o
+@ee_varskaalevik|57.8|27.5|ee|Värska alevik
+Seto Man Puhkekeskus|mh|||Silla 6/1|64001||17b|zy|o
+@ee_veteperekula|59.0|25.4|ee|Vetepere küla
+Simisalu loodusmaja|mh||||73416||te|196|o
+@ee_soontagakula|57.9|25.9|ee|Soontaga küla
+Soontaga metsamaja|ch||||68617||xo|1ba|mo
+@ee_spithamikula|59.1|23.4|ee|Spithami küla
+Spithami Puhkemajad|h|||Männi tee 10|91220||tt|13u|o
+@ee_reiukula|58.2|24.4|ee|Reiu küla
+Sunset Villa Reiu|mh|||Kulla tee 10|86508||ue|1gc|o
+@ee_torvekula|58.5|26.2|ee|Tõrve küla
+Tammemäe Jahimaja - Trofee|mh||||49013||10j|1dy|o
+@ee_paslepakula|58.9|23.3|ee|Paslepa küla
+Teeristi villa|mh|||1|91204||zo|1d8|o
+@ee_muratsikula|58.1|22.4|ee|Muratsi küla
+The Peaceful Vacation - Muratsi puhkemajad|ch||||93859||164|1cf|mo
+@ee_linnusekula|59.3|26.4|ee|Linnuse küla
+Toosikannu|ch||||44014||18z|14v|mo
+@ee_joekula|58.7|24.9|ee|Jõeküla
+Toosikannu Puhkekeskus|mh||||79218||tw|1b5|o
+@ee_iidekula|57.8|21.9|ee|Iide küla
+Torgu Royal Guesthouse|mh||||93101||1db|1d3|o
+@ee_lilbikula|58.1|22.4|ee|Lilbi küla
+Tõnise Talu Puhkemajad|ch||||93853||1g3|1cc|mo
+@ee_pikvakula|59.1|25.2|ee|Pikva küla
+Vana Tõlla peomaja hotell|h||||74409||1dp|1b4|o
+@ee_rassikula|58.5|25.2|ee|Rassi küla
+Vanapagana metsamaja|ch|||1|72007||10t|1ao|mo
+@ee_laiksaarekula|58.0|24.6|ee|Laiksaare küla
+Vango Imedemaa|mh||||86103||10j|18z|o
+@ee_antsla|57.7|26.4|ee|Antsla
+Veski Külalistemaja|mh|||Veski 10|66403||10g|zk|o
+@ee_voikula|58.4|23.3|ee|Võiküla
+Viirelaiu Majakavahi Puhkekompleks|h||||||148|13u|o
+@ee_vaikerosnakula|57.8|27.5|ee|Väike-Rõsna küla
+Värska sanatoorium|h|||4|64034||1fq|y5|o
+@ee_kaokula|58.1|26.2|ee|Käo küla
+Waide motell|mo||||61006||xd|1av|o

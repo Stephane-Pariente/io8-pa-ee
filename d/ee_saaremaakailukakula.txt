@@ -1,0 +1,7 @@
+@ee_saaremaakailukakula|58.1|22.5|ee|Saaremaa Kailuka küla
+Aaviku Puhkemaja|mh||||||15p|1bt|o
+Kadakate vahel|h||||||21l|3t7|o
+Lause puhketalu|mh||||||299|2nc|o
+Pähklimäe laagrikeskus|mh||||||132|1bs|o
+Rannamäe kortermajutus|mh||||94127||155|1ol|o
+Sutumatsi turismitalu|mh||||||1eb|1oj|o

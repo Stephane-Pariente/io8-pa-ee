@@ -1,0 +1,37 @@
+@ee_tartu|58.2|26.5|ee|Tartu
+Hotell Tartu|h||118|Soola 3|51013||1da|1sq|o
+V SpaaHotell|h||86|Riia 2|51004||1d1|1rk|o
+Tamme Hostel|ah||14|Kungla 2e|50403||19w|1nf|o
+Academus Hostel|ah|||Pepleri 14|51003||1ch|1ox|o
+Aleksandri Hotell|h||||||1bj|1u7|o
+Alexander Apartment|mh|||Tähtvere 44|||1fi|1m6|o
+Antonius|h||||||1eb|1pa|o
+Barclay hotell|h||||||1do|1pv|o
+Carolina Guesthouse|mh|||Friedrich Reinhold Kreutzwaldi 15|||1hv|1ha|o
+Citystop|h|||Mõisavahe 21|50707||1b8|24g|o
+Domus Dorpatensis Guest Apartments|mh|||Raekoja plats 1|||1dx|1po|o
+Draakon Hotel|h|||Raekoja plats 2|||1e3|1ph|o
+Hansa hotell|mh|||Aleksandri 46|||1bg|1ui|o
+Hektor Design Hostel|ah|||Riia 26|||1bc|1nm|o
+Hotel Sophia|h|3||Ringtee 75|50501||17m|1dj|o
+Hotell Dorpat|h|||Soola 6|51013||1dn|1sm|o
+Hotell Pallas|h|||Riia 4|||1d2|1r2|o
+Hotell SOHO|h|4||Rüütli 9|51007||1ec|1po|o
+Hugo.Stay|ah|||Raatuse 23|50603||1ek|1sc|o
+Looming|ah|||Kastani 38|50410||1bq|1nj|o
+Lydia hotell|h||||||1dv|1pl|o
+Riia Villa|h|||Riia 117a|50411||19i|1ia|o
+Tampere Maja|h|||Jaani 4|||1el|1p1|o
+Tartu Student Villa|ah|||Tähtvere 48|51007||1fk|1m1|o
+Tartu Üliõpilasküla|ah|||Pepleri 14|51003||1cg|1ow|o
+Terviseks|ah|||Raekoja plats 10|51004||1e4|1px|o
+Tiigi 6 homes|ah|||Tiigi 6|||1d0|1op|o
+Veeriku Villa|h|||Arhitekti 32|||1av|1e7|o
+Vikerkaare|mh|||Vikerkaare 40|51006||1e6|1jg|o
+Villa Margaretha|h|||Tähe 11|||1bu|1qq|o
+Filosoofi 1 Studio Apartments|ap||||||1bm|1oh|mo
+Gildi Apartment|ap|||Gildi 9|||1eg|1pv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kalda tee 70|||1cg|225|mo
+Rare Apartments|ap||||||1el|1tg|mo
+Station Tartu|ap|||Nelgi 13|50412||1bx|1h8|mo
+Tõnisson Apartments|ap||||||1cx|1l7|mo

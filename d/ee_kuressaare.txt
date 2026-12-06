@@ -1,0 +1,23 @@
+@ee_kuressaare|58.0|22.3|ee|Kuressaare
+Georg Ots Spaa Hotell|h||92|Tori 2|93810||1wh|1be|o
+Amante maja|mh||||||1xn|1e0|o
+Arabella|h||||||1zc|1fk|o
+Arensburg Boutique Hotel & Spa|h|||Lossi 15|93816||1xm|1f0|o
+Asa Spa Hotel|h|||Pargi 12|93810||1x2|1cs|o
+B&B Kodumajutus|ah||||||1xt|1h8|o
+Ekesparre Residents Hotell|h|||Lossi 27|93815||1wx|1eb|o
+Grand Rose SPA Hotell|h|||Tallinna 15|93811||1ym|1g4|o
+Hotell Repo|h||||||1yz|1ez|o
+Innu Turismitalu|mh||||||19v|1ki|o
+Johan SPA|h|||Kauba 13|93813||1yi|1er|o
+Linnahotell|h|||Lasteaia 7|93819||1xw|1er|o
+Mardi hotell|h||||||1za|1f3|o
+Ots|mh|||Tuule 31|93816||1ur|1hj|o
+Pärna Guesthouse & Apartments|mh||||||1xf|1fm|o
+SYG Hostel|ah||||||20a|1gx|o
+Spaa Hotell Meri|h|||Pargi 16|93810||1ws|1bz|o
+Spaa Hotell Saaremaa Valss|h|||Ravila 1a|93815||1y0|1bh|o
+Vanalinna võõrastemaja|h|||Kauba 10|93819||1yg|1f0|o
+Must Pärl|ch||||||185|1jn|mo
+Silbernagel Apartment|ch|||Raekoja 2a|93814||1y2|1g6|mo
+Südalinna apartment|ap|||Kiriku 2|93819||1yl|1fd|mo

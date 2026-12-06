@@ -1,0 +1,4 @@
+@ee_koljalakula|59.2|26.8|ee|Koljala küla
+Tuhamäe Hostel|ah||||43135||1a6|172|o
+Rosi Puhkemaja|ch||||43135||1cd|12i|mo
+Tuhamäe Hosteli puhkemaja|ch|||1|43135||1aa|16z|mo

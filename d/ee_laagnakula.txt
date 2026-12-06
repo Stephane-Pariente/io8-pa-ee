@@ -1,0 +1,8 @@
+@ee_laagnakula|59.2|27.8|ee|Laagna küla
+Hotel Laagna|h||||40110||1id|1as|o
+1|ch||||40110||1ib|1am|mo
+2|ch||||40110||1i8|1al|mo
+3|ch||||40110||1i6|1al|mo
+4|ch||||40110||1i9|1ah|mo
+5|ch||||40110||1i7|1ag|mo
+6|ch||||40110||1i6|1ac|mo

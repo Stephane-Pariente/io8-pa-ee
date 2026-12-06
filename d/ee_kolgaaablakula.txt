@@ -1,0 +1,7 @@
+@ee_kolgaaablakula|59.4|25.4|ee|Kolga-Aabla küla
+Aablaranna Puhkemaja|mh||||74717||1cq|100|o
+Hara puhkemaja|mh||||||18z|20z|o
+Hara sadama kämpingud|mh||||||1g3|1mq|o
+Klaukse külalistemaja|mh||||||1au|zj|o
+Kuivoja Puhkekeskus|ah||||||1b2|2do|o
+Kärka puhkemajad|mh||||||1jp|2g8|o
